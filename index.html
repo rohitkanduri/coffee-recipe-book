@@ -9,25 +9,24 @@
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --paper: #FBF8F3;
-      --paper-warm: #F4EFE6;
-      --card: #FFFFFF;
-      --ink: #2C241E;
-      --ink-muted: #6E6257;
-      --ink-soft: #96897D;
-      --brass: #B08A57;
-      --brass-dark: #8E6C3E;
-      --brass-tint: rgba(176, 138, 87, 0.12);
-      --sage: #5E6F5B;
-      --sage-tint: rgba(94, 111, 91, 0.12);
-      --roast: #4B3627;
-      --roast-tint: rgba(75, 54, 39, 0.08);
-      --border: #E5DDD0;
-      --border-strong: #D4C8B6;
-      --danger: #A94438;
-      --shadow-sm: 0 2px 10px rgba(44, 36, 30, 0.04);
-      --shadow-md: 0 10px 30px rgba(44, 36, 30, 0.08);
-      --shadow-lg: 0 22px 54px rgba(44, 36, 30, 0.16);
+      --paper: #F7F2EA;
+      --paper-warm: #EFE7DA;
+      --card: #FCF9F4;
+      --ink: #2B1D14;
+      --ink-muted: #6A584B;
+      --ink-soft: #948274;
+      --brass: #9C6B3F;
+      --brass-dark: #6F4928;
+      --brass-tint: rgba(156, 107, 63, 0.13);
+      --sage: #5A6552;
+      --sage-tint: rgba(90, 101, 82, 0.13);
+      --roast: #3E271A;
+      --border: #E0D4C3;
+      --border-strong: #CBB9A2;
+      --danger: #9B3B2E;
+      --shadow-sm: 0 2px 10px rgba(43, 29, 20, 0.045);
+      --shadow-md: 0 12px 32px rgba(43, 29, 20, 0.085);
+      --shadow-lg: 0 24px 56px rgba(43, 29, 20, 0.18);
       --serif: 'Cormorant Garamond', Georgia, serif;
       --sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
       --radius: 12px;
@@ -53,19 +52,19 @@
       justify-content: center;
       padding: 36px 20px;
       background:
-        radial-gradient(circle at 18% 20%, rgba(176, 138, 87, 0.10), transparent 45%),
-        radial-gradient(circle at 82% 80%, rgba(94, 111, 91, 0.09), transparent 48%),
+        radial-gradient(circle at 16% 18%, rgba(156, 107, 63, 0.12), transparent 44%),
+        radial-gradient(circle at 84% 82%, rgba(62, 39, 26, 0.09), transparent 48%),
         var(--paper);
       border-bottom: 1px solid var(--border);
     }
 
     .cover-frame {
-      max-width: 780px;
+      max-width: 760px;
       width: 100%;
       background: var(--card);
       border: 1px solid var(--border-strong);
       border-radius: 18px;
-      padding: 54px 40px 48px;
+      padding: 52px 38px 46px;
       text-align: center;
       box-shadow: var(--shadow-md);
       position: relative;
@@ -75,7 +74,7 @@
       content: "";
       position: absolute;
       inset: 10px;
-      border: 1px solid rgba(176, 138, 87, 0.35);
+      border: 1px solid rgba(156, 107, 63, 0.36);
       border-radius: 12px;
       pointer-events: none;
     }
@@ -86,21 +85,21 @@
       text-transform: uppercase;
       color: var(--brass-dark);
       font-weight: 600;
-      margin-bottom: 18px;
+      margin-bottom: 16px;
     }
 
     .cover-botanical {
-      width: 132px;
-      height: 112px;
-      margin: 0 auto 14px;
+      width: 148px;
+      height: 120px;
+      margin: 0 auto 12px;
       display: block;
     }
 
     .cover-title {
       font-family: var(--serif);
-      font-size: clamp(2.6rem, 6vw, 4.1rem);
+      font-size: clamp(2.65rem, 6vw, 4.15rem);
       font-weight: 600;
-      line-height: 1.05;
+      line-height: 1.04;
       margin: 0 0 12px;
       color: var(--ink);
       letter-spacing: -0.01em;
@@ -111,7 +110,7 @@
       font-style: italic;
       font-size: 1.35rem;
       color: var(--ink-muted);
-      margin: 0 auto 28px;
+      margin: 0 auto 26px;
       max-width: 520px;
     }
 
@@ -119,32 +118,32 @@
       display: flex;
       justify-content: center;
       flex-wrap: wrap;
-      gap: 10px 22px;
-      font-size: 12px;
-      letter-spacing: 0.12em;
+      gap: 10px 20px;
+      font-size: 11.5px;
+      letter-spacing: 0.13em;
       text-transform: uppercase;
       color: var(--ink-soft);
-      margin-bottom: 32px;
+      margin-bottom: 30px;
     }
 
     .cover-cta {
       display: inline-flex;
       align-items: center;
       gap: 10px;
-      background: var(--ink);
-      color: var(--paper);
+      background: var(--roast);
+      color: var(--card);
       text-decoration: none;
       padding: 13px 28px;
       border-radius: 999px;
-      font-size: 13px;
+      font-size: 12.5px;
       font-weight: 500;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.09em;
       text-transform: uppercase;
       transition: transform 0.18s ease, background 0.18s ease;
     }
 
     .cover-cta:hover {
-      background: var(--roast);
+      background: var(--brass-dark);
       transform: translateY(-1px);
     }
 
@@ -153,7 +152,7 @@
       position: sticky;
       top: 0;
       z-index: 40;
-      background: rgba(251, 248, 243, 0.94);
+      background: rgba(247, 242, 234, 0.94);
       backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--border);
     }
@@ -171,13 +170,10 @@
 
     .nav-brand {
       font-family: var(--serif);
-      font-size: 1.35rem;
+      font-size: 1.38rem;
       font-weight: 600;
       color: var(--ink);
       text-decoration: none;
-      display: flex;
-      align-items: center;
-      gap: 8px;
     }
 
     .nav-links {
@@ -237,7 +233,7 @@
     }
 
     .chapter {
-      padding: 56px 0 28px;
+      padding: 56px 0 30px;
       border-bottom: 1px solid var(--border);
     }
     .chapter:last-child { border-bottom: none; }
@@ -295,22 +291,22 @@
     }
     .btn:hover { background: var(--paper-warm); }
     .btn-primary {
-      background: var(--ink);
-      color: var(--paper);
-      border-color: var(--ink);
+      background: var(--roast);
+      color: var(--card);
+      border-color: var(--roast);
     }
-    .btn-primary:hover { background: var(--roast); }
+    .btn-primary:hover { background: var(--brass-dark); border-color: var(--brass-dark); }
     .btn-brass {
       background: var(--brass-tint);
       color: var(--brass-dark);
-      border-color: rgba(176, 138, 87, 0.4);
+      border-color: rgba(156, 107, 63, 0.42);
     }
-    .btn-brass:hover { background: rgba(176, 138, 87, 0.2); }
+    .btn-brass:hover { background: rgba(156, 107, 63, 0.22); }
     .btn-danger {
       color: var(--danger);
-      border-color: rgba(169, 68, 56, 0.35);
+      border-color: rgba(155, 59, 46, 0.35);
     }
-    .btn-danger:hover { background: rgba(169, 68, 56, 0.08); }
+    .btn-danger:hover { background: rgba(155, 59, 46, 0.08); }
     .btn-sm { padding: 5px 11px; font-size: 12px; }
 
     /* ================= FILTER BAR ================= */
@@ -325,11 +321,7 @@
       border: 1px solid var(--border);
     }
 
-    .search-row {
-      display: flex;
-      gap: 10px;
-      flex-wrap: wrap;
-    }
+    .search-row { display: flex; gap: 10px; flex-wrap: wrap; }
 
     .search-input {
       flex: 1;
@@ -342,17 +334,9 @@
       font-size: 14px;
       color: var(--ink);
     }
-    .search-input:focus {
-      outline: none;
-      border-color: var(--brass);
-    }
+    .search-input:focus { outline: none; border-color: var(--brass); }
 
-    .chip-row {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
+    .chip-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 
     .chip-label {
       font-size: 11px;
@@ -375,9 +359,9 @@
     }
     .chip:hover { border-color: var(--brass); color: var(--ink); }
     .chip.active {
-      background: var(--ink);
-      color: var(--paper);
-      border-color: var(--ink);
+      background: var(--roast);
+      color: var(--card);
+      border-color: var(--roast);
     }
 
     /* ================= RECIPE GRID ================= */
@@ -398,10 +382,7 @@
       transition: transform 0.18s ease, box-shadow 0.18s ease;
       cursor: pointer;
     }
-    .recipe-card:hover {
-      transform: translateY(-2px);
-      box-shadow: var(--shadow-md);
-    }
+    .recipe-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
 
     .recipe-thumb {
       width: 100%;
@@ -413,17 +394,8 @@
       align-items: center;
       justify-content: center;
     }
-    .recipe-thumb img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }
-    .recipe-thumb-placeholder {
-      text-align: center;
-      color: var(--ink-soft);
-      padding: 20px;
-    }
+    .recipe-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .recipe-thumb-placeholder { text-align: center; color: var(--ink-soft); padding: 20px; }
 
     .recipe-badges {
       position: absolute;
@@ -437,7 +409,7 @@
     }
 
     .badge {
-      background: rgba(251, 248, 243, 0.94);
+      background: rgba(252, 249, 244, 0.94);
       border: 1px solid var(--border-strong);
       color: var(--ink);
       font-size: 11px;
@@ -448,34 +420,14 @@
       border-radius: 999px;
     }
     .badge-sage {
-      background: rgba(242, 246, 241, 0.95);
+      background: rgba(238, 243, 236, 0.95);
       color: var(--sage);
-      border-color: rgba(94, 111, 91, 0.35);
+      border-color: rgba(90, 101, 82, 0.35);
     }
 
-    .recipe-body {
-      padding: 18px 20px 20px;
-      display: flex;
-      flex-direction: column;
-      flex: 1;
-    }
-
-    .recipe-title {
-      font-family: var(--serif);
-      font-size: 1.55rem;
-      font-weight: 600;
-      margin: 0 0 2px;
-      line-height: 1.18;
-    }
-
-    .recipe-bean-sub {
-      font-family: var(--serif);
-      font-style: italic;
-      font-size: 1.02rem;
-      color: var(--brass-dark);
-      margin: 0 0 10px;
-    }
-
+    .recipe-body { padding: 18px 20px 20px; display: flex; flex-direction: column; flex: 1; }
+    .recipe-title { font-family: var(--serif); font-size: 1.55rem; font-weight: 600; margin: 0 0 2px; line-height: 1.18; }
+    .recipe-bean-sub { font-family: var(--serif); font-style: italic; font-size: 1.02rem; color: var(--brass-dark); margin: 0 0 10px; }
     .recipe-summary {
       font-size: 13.5px;
       color: var(--ink-muted);
@@ -485,7 +437,6 @@
       -webkit-box-orient: vertical;
       overflow: hidden;
     }
-
     .recipe-footer {
       margin-top: auto;
       padding-top: 12px;
@@ -498,12 +449,7 @@
     }
 
     /* ================= SYRUP GRID ================= */
-    .syrup-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
-      gap: 18px;
-    }
-
+    .syrup-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 18px; }
     .syrup-card {
       background: var(--card);
       border: 1px solid var(--border);
@@ -514,22 +460,8 @@
       flex-direction: column;
       gap: 10px;
     }
-
-    .syrup-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 10px;
-    }
-
-    .syrup-name {
-      font-family: var(--serif);
-      font-size: 1.45rem;
-      font-weight: 600;
-      margin: 0;
-      line-height: 1.15;
-    }
-
+    .syrup-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+    .syrup-name { font-family: var(--serif); font-size: 1.45rem; font-weight: 600; margin: 0; line-height: 1.15; }
     .origin-tag {
       font-size: 10.5px;
       font-weight: 600;
@@ -539,29 +471,10 @@
       border-radius: 999px;
       white-space: nowrap;
     }
-    .origin-coffee {
-      background: var(--brass-tint);
-      color: var(--brass-dark);
-      border: 1px solid rgba(176, 138, 87, 0.35);
-    }
-    .origin-matcha {
-      background: var(--sage-tint);
-      color: var(--sage);
-      border: 1px solid rgba(94, 111, 91, 0.35);
-    }
-
-    .syrup-ratio {
-      font-size: 12.5px;
-      font-weight: 600;
-      color: var(--brass-dark);
-    }
-
-    .syrup-notes {
-      font-size: 13.5px;
-      color: var(--ink-muted);
-      margin: 0;
-    }
-
+    .origin-coffee { background: var(--brass-tint); color: var(--brass-dark); border: 1px solid rgba(156, 107, 63, 0.36); }
+    .origin-matcha { background: var(--sage-tint); color: var(--sage); border: 1px solid rgba(90, 101, 82, 0.35); }
+    .syrup-ratio { font-size: 12.5px; font-weight: 600; color: var(--brass-dark); }
+    .syrup-notes { font-size: 13.5px; color: var(--ink-muted); margin: 0; }
     .syrup-meta {
       margin-top: auto;
       padding-top: 10px;
@@ -575,433 +488,78 @@
     }
 
     /* ================= BEAN RANKINGS & NINJA DIAL-IN ================= */
-    .bean-list {
-      display: flex;
-      flex-direction: column;
-      gap: 18px;
-    }
-
-    .bean-card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 22px 24px;
-      box-shadow: var(--shadow-sm);
-    }
-
-    .bean-header {
-      display: flex;
-      align-items: flex-start;
-      justify-content: space-between;
-      gap: 16px;
-      flex-wrap: wrap;
-      margin-bottom: 14px;
-    }
-
-    .bean-rank-wrap {
-      display: flex;
-      align-items: flex-start;
-      gap: 14px;
-    }
-
+    .bean-list { display: flex; flex-direction: column; gap: 18px; }
+    .bean-card { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 22px 24px; box-shadow: var(--shadow-sm); }
+    .bean-header { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 14px; }
+    .bean-rank-wrap { display: flex; align-items: flex-start; gap: 14px; }
     .rank-badge {
-      width: 38px;
-      height: 38px;
-      border-radius: 50%;
-      background: var(--paper-warm);
-      border: 1px solid var(--brass);
-      color: var(--brass-dark);
-      font-family: var(--serif);
-      font-size: 1.25rem;
-      font-weight: 700;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
+      width: 38px; height: 38px; border-radius: 50%;
+      background: var(--paper-warm); border: 1px solid var(--brass); color: var(--brass-dark);
+      font-family: var(--serif); font-size: 1.25rem; font-weight: 700;
+      display: flex; align-items: center; justify-content: center; flex-shrink: 0;
     }
-
-    .bean-title {
-      font-family: var(--serif);
-      font-size: 1.65rem;
-      font-weight: 600;
-      margin: 0;
-      line-height: 1.15;
-    }
-
-    .bean-sub {
-      font-size: 13px;
-      color: var(--ink-muted);
-      margin-top: 3px;
-    }
-
-    .bean-score-box {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
+    .bean-title { font-family: var(--serif); font-size: 1.65rem; font-weight: 600; margin: 0; line-height: 1.15; }
+    .bean-sub { font-size: 13px; color: var(--ink-muted); margin-top: 3px; }
+    .bean-score-box { display: flex; align-items: center; gap: 10px; }
     .bean-score {
-      font-family: var(--serif);
-      font-size: 1.5rem;
-      font-weight: 700;
-      color: var(--roast);
-      background: var(--paper-warm);
-      border: 1px solid var(--border-strong);
-      padding: 4px 14px;
-      border-radius: 999px;
+      font-family: var(--serif); font-size: 1.5rem; font-weight: 700; color: var(--roast);
+      background: var(--paper-warm); border: 1px solid var(--border-strong); padding: 4px 14px; border-radius: 999px;
     }
-
-    .ninja-panel {
-      background: var(--paper);
-      border: 1px solid var(--border-strong);
-      border-radius: 10px;
-      padding: 15px 18px;
-      margin: 14px 0;
-    }
-
-    .ninja-panel-title {
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      color: var(--brass-dark);
-      margin: 0 0 12px;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .ninja-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
-      gap: 10px 16px;
-    }
-
-    .ninja-spec {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 9px 12px;
-    }
-
-    .ninja-spec-label {
-      display: block;
-      font-size: 10.5px;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      color: var(--ink-soft);
-      font-weight: 600;
-      margin-bottom: 2px;
-    }
-
-    .ninja-spec-val {
-      font-size: 13.5px;
-      font-weight: 600;
-      color: var(--ink);
-    }
-
-    .ninja-prep-note {
-      margin-top: 10px;
-      padding-top: 10px;
-      border-top: 1px dashed var(--border-strong);
-      font-size: 13px;
-      color: var(--ink-muted);
-    }
-
-    .bean-footer {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-top: 12px;
-    }
+    .ninja-panel { background: var(--paper); border: 1px solid var(--border-strong); border-radius: 10px; padding: 15px 18px; margin: 14px 0; }
+    .ninja-panel-title { font-size: 11px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--brass-dark); margin: 0 0 12px; }
+    .ninja-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); gap: 10px 16px; }
+    .ninja-spec { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 9px 12px; }
+    .ninja-spec-label { display: block; font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.1em; color: var(--ink-soft); font-weight: 600; margin-bottom: 2px; }
+    .ninja-spec-val { font-size: 13.5px; font-weight: 600; color: var(--ink); }
+    .ninja-prep-note { margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--border-strong); font-size: 13px; color: var(--ink-muted); }
+    .bean-footer { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
 
     /* ================= RATIOS GRID ================= */
-    .ratio-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 18px;
-    }
-
-    .ratio-card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 22px;
-      box-shadow: var(--shadow-sm);
-    }
-
-    .ratio-kicker {
-      font-size: 11px;
-      text-transform: uppercase;
-      letter-spacing: 0.16em;
-      color: var(--brass-dark);
-      font-weight: 600;
-    }
-
-    .ratio-title {
-      font-family: var(--serif);
-      font-size: 1.55rem;
-      font-weight: 600;
-      margin: 4px 0 8px;
-    }
-
-    .ratio-formula {
-      font-size: 14px;
-      font-weight: 600;
-      background: var(--paper-warm);
-      padding: 8px 12px;
-      border-radius: 8px;
-      border: 1px solid var(--border);
-      margin-bottom: 10px;
-    }
-
-    .ratio-tip {
-      font-size: 13px;
-      color: var(--ink-muted);
-      margin: 0;
-    }
+    .ratio-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; }
+    .ratio-card { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 22px; box-shadow: var(--shadow-sm); }
+    .ratio-kicker { font-size: 11px; text-transform: uppercase; letter-spacing: 0.16em; color: var(--brass-dark); font-weight: 600; }
+    .ratio-title { font-family: var(--serif); font-size: 1.55rem; font-weight: 600; margin: 4px 0 8px; }
+    .ratio-formula { font-size: 14px; font-weight: 600; background: var(--paper-warm); padding: 8px 12px; border-radius: 8px; border: 1px solid var(--border); margin-bottom: 10px; }
+    .ratio-tip { font-size: 13px; color: var(--ink-muted); margin: 0; }
 
     /* ================= MODALS ================= */
-    .modal-backdrop {
-      position: fixed;
-      inset: 0;
-      background: rgba(34, 27, 22, 0.58);
-      backdrop-filter: blur(4px);
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 20px;
-      z-index: 100;
-      overflow-y: auto;
-    }
+    .modal-backdrop { position: fixed; inset: 0; background: rgba(34, 22, 15, 0.6); backdrop-filter: blur(4px); display: none; align-items: center; justify-content: center; padding: 20px; z-index: 100; overflow-y: auto; }
     .modal-backdrop.open { display: flex; }
+    .modal-card { background: var(--paper); border: 1px solid var(--border-strong); border-radius: 16px; width: 100%; max-width: 680px; max-height: 90vh; overflow-y: auto; padding: 28px; box-shadow: var(--shadow-lg); position: relative; }
+    .modal-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 18px; padding-bottom: 14px; border-bottom: 1px solid var(--border); }
+    .modal-title { font-family: var(--serif); font-size: 1.9rem; font-weight: 600; margin: 0; line-height: 1.12; }
+    .close-btn { background: var(--card); border: 1px solid var(--border-strong); width: 34px; height: 34px; border-radius: 50%; font-size: 18px; cursor: pointer; color: var(--ink); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
 
-    .modal-card {
-      background: var(--paper);
-      border: 1px solid var(--border-strong);
-      border-radius: 16px;
-      width: 100%;
-      max-width: 680px;
-      max-height: 90vh;
-      overflow-y: auto;
-      padding: 28px;
-      box-shadow: var(--shadow-lg);
-      position: relative;
-    }
-
-    .modal-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 12px;
-      margin-bottom: 18px;
-      padding-bottom: 14px;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .modal-title {
-      font-family: var(--serif);
-      font-size: 1.9rem;
-      font-weight: 600;
-      margin: 0;
-      line-height: 1.12;
-    }
-
-    .close-btn {
-      background: var(--card);
-      border: 1px solid var(--border-strong);
-      width: 34px;
-      height: 34px;
-      border-radius: 50%;
-      font-size: 18px;
-      cursor: pointer;
-      color: var(--ink);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-    }
-
-    /* Forms */
-    .form-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 14px;
-    }
-    @media (max-width: 600px) {
-      .form-grid { grid-template-columns: 1fr; }
-    }
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    @media (max-width: 600px) { .form-grid { grid-template-columns: 1fr; } }
     .form-full { grid-column: 1 / -1; }
-
-    .field label {
-      display: block;
-      font-size: 12px;
-      font-weight: 600;
-      color: var(--ink-muted);
-      margin-bottom: 5px;
-    }
-
-    .field input,
-    .field select,
-    .field textarea {
-      width: 100%;
-      padding: 9px 12px;
-      border-radius: 8px;
-      border: 1px solid var(--border-strong);
-      background: var(--card);
-      font-family: var(--sans);
-      font-size: 14px;
-      color: var(--ink);
-    }
+    .field label { display: block; font-size: 12px; font-weight: 600; color: var(--ink-muted); margin-bottom: 5px; }
+    .field input, .field select, .field textarea { width: 100%; padding: 9px 12px; border-radius: 8px; border: 1px solid var(--border-strong); background: var(--card); font-family: var(--sans); font-size: 14px; color: var(--ink); }
     .field textarea { min-height: 84px; resize: vertical; }
-    .field input:focus, .field select:focus, .field textarea:focus {
-      outline: none;
-      border-color: var(--brass);
-    }
+    .field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--brass); }
+    .form-section-label { grid-column: 1 / -1; font-size: 11px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--brass-dark); margin-top: 8px; padding-top: 12px; border-top: 1px solid var(--border); }
+    .modal-actions { display: flex; justify-content: flex-end; gap: 10px; flex-wrap: wrap; margin-top: 22px; padding-top: 16px; border-top: 1px solid var(--border); }
 
-    .form-section-label {
-      grid-column: 1 / -1;
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      color: var(--brass-dark);
-      margin-top: 8px;
-      padding-top: 12px;
-      border-top: 1px solid var(--border);
-    }
-
-    .modal-actions {
-      display: flex;
-      justify-content: flex-end;
-      gap: 10px;
-      flex-wrap: wrap;
-      margin-top: 22px;
-      padding-top: 16px;
-      border-top: 1px solid var(--border);
-    }
-
-    /* Detail Modal Layout */
-    .detail-hero {
-      display: grid;
-      grid-template-columns: 220px 1fr;
-      gap: 22px;
-      margin-bottom: 20px;
-    }
-    @media (max-width: 620px) {
-      .detail-hero { grid-template-columns: 1fr; }
-    }
-
-    .detail-photo {
-      width: 100%;
-      aspect-ratio: 1 / 1;
-      border-radius: 12px;
-      overflow: hidden;
-      border: 1px solid var(--border-strong);
-      background: var(--paper-warm);
-      cursor: zoom-in;
-    }
-    .detail-photo img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }
-
-    .detail-cols {
-      display: grid;
-      grid-template-columns: 1fr 1.25fr;
-      gap: 20px;
-    }
-    @media (max-width: 620px) {
-      .detail-cols { grid-template-columns: 1fr; }
-    }
-
-    .detail-box {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 16px;
-    }
-    .detail-box h4 {
-      margin: 0 0 10px;
-      font-size: 11px;
-      text-transform: uppercase;
-      letter-spacing: 0.16em;
-      color: var(--brass-dark);
-    }
-    .detail-box ul, .detail-box ol {
-      margin: 0;
-      padding-left: 18px;
-      font-size: 14px;
-    }
+    .detail-hero { display: grid; grid-template-columns: 220px 1fr; gap: 22px; margin-bottom: 20px; }
+    @media (max-width: 620px) { .detail-hero { grid-template-columns: 1fr; } }
+    .detail-photo { width: 100%; aspect-ratio: 1 / 1; border-radius: 12px; overflow: hidden; border: 1px solid var(--border-strong); background: var(--paper-warm); cursor: zoom-in; }
+    .detail-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .detail-cols { display: grid; grid-template-columns: 1fr 1.25fr; gap: 20px; }
+    @media (max-width: 620px) { .detail-cols { grid-template-columns: 1fr; } }
+    .detail-box { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 16px; }
+    .detail-box h4 { margin: 0 0 10px; font-size: 11px; text-transform: uppercase; letter-spacing: 0.16em; color: var(--brass-dark); }
+    .detail-box ul, .detail-box ol { margin: 0; padding-left: 18px; font-size: 14px; }
     .detail-box li { margin-bottom: 6px; }
 
-    /* Cropper */
-    .cropper-stage {
-      width: 300px;
-      height: 300px;
-      margin: 0 auto 14px;
-      position: relative;
-      overflow: hidden;
-      border-radius: 12px;
-      border: 2px solid var(--brass);
-      background: #1C1815;
-      touch-action: none;
-      cursor: grab;
-    }
-    .cropper-stage img {
-      position: absolute;
-      top: 0;
-      left: 0;
-      user-select: none;
-      -webkit-user-drag: none;
-      transform-origin: 0 0;
-    }
+    .cropper-stage { width: 300px; height: 300px; margin: 0 auto 14px; position: relative; overflow: hidden; border-radius: 12px; border: 2px solid var(--brass); background: #1C140F; touch-action: none; cursor: grab; }
+    .cropper-stage img { position: absolute; top: 0; left: 0; user-select: none; -webkit-user-drag: none; transform-origin: 0 0; }
 
-    /* Lightbox */
-    .lightbox {
-      position: fixed;
-      inset: 0;
-      background: rgba(20, 16, 13, 0.9);
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 24px;
-      z-index: 150;
-      cursor: zoom-out;
-    }
+    .lightbox { position: fixed; inset: 0; background: rgba(20, 14, 10, 0.9); display: none; align-items: center; justify-content: center; padding: 24px; z-index: 150; cursor: zoom-out; }
     .lightbox.open { display: flex; }
-    .lightbox img {
-      max-width: 92vw;
-      max-height: 88vh;
-      border-radius: 12px;
-      box-shadow: var(--shadow-lg);
-    }
+    .lightbox img { max-width: 92vw; max-height: 88vh; border-radius: 12px; box-shadow: var(--shadow-lg); }
 
-    /* Toast */
-    .toast {
-      position: fixed;
-      bottom: 22px;
-      right: 22px;
-      background: var(--ink);
-      color: var(--paper);
-      padding: 11px 18px;
-      border-radius: 999px;
-      font-size: 13px;
-      box-shadow: var(--shadow-md);
-      opacity: 0;
-      transform: translateY(10px);
-      pointer-events: none;
-      transition: all 0.2s ease;
-      z-index: 200;
-    }
-    .toast.show {
-      opacity: 1;
-      transform: translateY(0);
-    }
+    .toast { position: fixed; bottom: 22px; right: 22px; background: var(--roast); color: var(--card); padding: 11px 18px; border-radius: 999px; font-size: 13px; box-shadow: var(--shadow-md); opacity: 0; transform: translateY(10px); pointer-events: none; transition: all 0.2s ease; z-index: 200; }
+    .toast.show { opacity: 1; transform: translateY(0); }
   </style>
 </head>
 <body>
@@ -1009,17 +567,20 @@
   <!-- ================= COVER ================= -->
   <header class="cover" id="top">
     <div class="cover-frame">
-      <div class="cover-kicker">House Espresso &amp; Apothecary Compendium</div>
+      <div class="cover-kicker">Espresso • Apothecary • Compendium</div>
 
-      <!-- Botanical Coffea Arabica Emblem -->
-      <svg class="cover-botanical" viewBox="0 0 160 130" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <path d="M26 106C54 84 88 58 134 24" stroke="#6E5338" stroke-width="2.2" stroke-linecap="round"/>
-        <path d="M58 82C42 74 32 58 36 42C52 43 64 56 62 76" fill="#5E6F5B" fill-opacity="0.22" stroke="#5E6F5B" stroke-width="1.6"/>
-        <path d="M84 62C88 42 104 30 120 33C118 50 105 62 86 63" fill="#5E6F5B" fill-opacity="0.26" stroke="#5E6F5B" stroke-width="1.6"/>
-        <path d="M74 70C92 72 108 84 110 100C93 100 79 89 75 72" fill="#5E6F5B" fill-opacity="0.18" stroke="#5E6F5B" stroke-width="1.6"/>
-        <ellipse cx="64" cy="88" rx="8" ry="10.5" transform="rotate(-24 64 88)" fill="#A94438" fill-opacity="0.82" stroke="#6E2A22" stroke-width="1.3"/>
-        <ellipse cx="97" cy="51" rx="7.5" ry="9.8" transform="rotate(18 97 51)" fill="#B08A57" fill-opacity="0.85" stroke="#6E5338" stroke-width="1.3"/>
-        <ellipse cx="114" cy="39" rx="6.5" ry="8.5" transform="rotate(-12 114 39)" fill="#A94438" fill-opacity="0.78" stroke="#6E2A22" stroke-width="1.3"/>
+      <!-- Coffee Cherry, Crema Cup & Botanical Emblem -->
+      <svg class="cover-botanical" viewBox="0 0 180 140" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M24 114C62 96 112 72 156 38" stroke="#6F4928" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M52 98C36 86 30 68 37 52C53 56 62 72 56 94" fill="#5A6552" fill-opacity="0.22" stroke="#5A6552" stroke-width="1.5"/>
+        <path d="M126 62C132 42 148 30 163 34C160 51 146 62 128 63" fill="#5A6552" fill-opacity="0.22" stroke="#5A6552" stroke-width="1.5"/>
+        <rect x="64" y="42" width="52" height="44" rx="14" fill="#FCF9F4" stroke="#3E271A" stroke-width="2"/>
+        <path d="M116 52H126C132 52 135 56 135 61C135 66 132 70 126 70H116" stroke="#3E271A" stroke-width="2" stroke-linecap="round"/>
+        <path d="M74 34C71 28 76 23 74 18" stroke="#9C6B3F" stroke-width="1.8" stroke-linecap="round"/>
+        <path d="M90 32C87 26 92 21 90 16" stroke="#9C6B3F" stroke-width="1.8" stroke-linecap="round"/>
+        <path d="M106 34C103 28 108 23 106 18" stroke="#9C6B3F" stroke-width="1.8" stroke-linecap="round"/>
+        <ellipse cx="64" cy="96" rx="7" ry="9" transform="rotate(-22 64 96)" fill="#9B3B2E" fill-opacity="0.82"/>
+        <ellipse cx="118" cy="86" rx="6.5" ry="8.5" transform="rotate(18 118 86)" fill="#9C6B3F" fill-opacity="0.85"/>
       </svg>
 
       <h1 class="cover-title">Rohit’s Coffee Book</h1>
@@ -1055,7 +616,6 @@
   </nav>
 
   <main class="container">
-
     <!-- ================= CHAPTER I: DRINK INDEX ================= -->
     <section class="chapter" id="chapter-drinks">
       <div class="chapter-head">
@@ -1102,7 +662,6 @@
         </div>
         <button class="btn btn-primary" type="button" onclick="openSyrupModal()">+ Add House Syrup</button>
       </div>
-
       <div class="syrup-grid" id="syrupGrid"></div>
     </section>
 
@@ -1146,34 +705,31 @@
           <span class="ratio-kicker">Straight Shot</span>
           <h3 class="ratio-title">Dialed Double Espresso</h3>
           <div class="ratio-formula">18g dose → 36g out (1:2) • 26–30s</div>
-          <p class="ratio-tip">Use <strong>Strength •••</strong> (3 dots). If dark or medium-dark roasts taste burnt, set hidden menu <code>_h06</code> water temp to <strong>LO (1 dot)</strong> and manually stop the shot around 27s.</p>
+          <p class="ratio-tip">Use <strong>Strength •••</strong>. For darker roasts, set hidden menu <code>_h06</code> water temp to <strong>LO</strong> and manually stop around 27s.</p>
         </div>
-
         <div class="ratio-card">
           <span class="ratio-kicker">1:1 Milk Balance</span>
           <h3 class="ratio-title">Velvet Cortado</h3>
           <div class="ratio-formula">36g double espresso + 45–60ml steamed milk</div>
-          <p class="ratio-tip">Steam whole or oat milk on low aeration for thin microfoam. Keeps caramel and nut notes front and center without diluting body.</p>
+          <p class="ratio-tip">Steam whole or oat milk on low aeration for thin microfoam that keeps spice and nut notes clear.</p>
         </div>
-
         <div class="ratio-card">
           <span class="ratio-kicker">Signature Iced</span>
           <h3 class="ratio-title">Iced Syrup Latte</h3>
           <div class="ratio-formula">15–20ml syrup + 140ml milk + ice + 36g shot</div>
-          <p class="ratio-tip">Swirl the hot espresso directly into the house syrup first so spices and aromatics bloom before hitting cold milk and ice.</p>
+          <p class="ratio-tip">Swirl hot espresso directly into the house syrup first so aromatics bloom before hitting ice.</p>
         </div>
-
         <div class="ratio-card">
           <span class="ratio-kicker">Cold Foam Topper</span>
           <h3 class="ratio-title">Sweet Cream Cold Foam</h3>
           <div class="ratio-formula">45ml heavy cream + 30ml 2% milk + 10ml syrup</div>
-          <p class="ratio-tip">Run the Ninja cold froth cycle once until glossy and pourable—thick enough to float over iced americano or cold brew without sinking.</p>
+          <p class="ratio-tip">Run one cold froth cycle until glossy and pourable so it floats over iced espresso or cold brew.</p>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- ================= RECIPE DETAIL MODAL ================= -->
+  <!-- ================= MODALS (same functional structure as v1) ================= -->
   <div class="modal-backdrop" id="detailModal">
     <div class="modal-card">
       <div class="modal-head">
@@ -1184,7 +740,6 @@
         </div>
         <button class="close-btn" type="button" onclick="closeModal('detailModal')">×</button>
       </div>
-
       <div class="detail-hero">
         <div class="detail-photo" id="detailPhotoWrap" onclick="openLightbox()">
           <img id="detailPhotoImg" src="" alt="" />
@@ -1195,18 +750,10 @@
           <div id="detailBrewHint" class="ninja-spec" style="display:none;"></div>
         </div>
       </div>
-
       <div class="detail-cols">
-        <div class="detail-box">
-          <h4>Ingredients</h4>
-          <ul id="detailIngredients"></ul>
-        </div>
-        <div class="detail-box">
-          <h4>Method</h4>
-          <ol id="detailSteps"></ol>
-        </div>
+        <div class="detail-box"><h4>Ingredients</h4><ul id="detailIngredients"></ul></div>
+        <div class="detail-box"><h4>Method</h4><ol id="detailSteps"></ol></div>
       </div>
-
       <div class="modal-actions">
         <button class="btn btn-brass" type="button" onclick="exportRecipeCard('4x6')">Download 4×6 Print Card</button>
         <button class="btn btn-brass" type="button" onclick="exportRecipeCard('9x16')">Download 9×16 Story Card</button>
@@ -1216,407 +763,125 @@
     </div>
   </div>
 
-  <!-- ================= ADD / EDIT RECIPE MODAL ================= -->
   <div class="modal-backdrop" id="recipeFormModal">
     <div class="modal-card">
       <div class="modal-head">
         <h3 class="modal-title" id="recipeFormTitle">Add Drink Recipe</h3>
         <button class="close-btn" type="button" onclick="closeModal('recipeFormModal')">×</button>
       </div>
-
       <form id="recipeForm" onsubmit="saveRecipe(event)">
         <input type="hidden" id="recId" />
         <div class="form-grid">
-          <div class="field form-full">
-            <label>Drink Name *</label>
-            <input type="text" id="recTitle" required placeholder="e.g., Iced Ginger Cardamom Cortado" />
-          </div>
-
-          <div class="field">
-            <label>Prep Style</label>
-            <select id="recPrep">
-              <option value="Iced">Iced</option>
-              <option value="Hot">Hot</option>
-              <option value="Cloud / Foam">Cloud / Foam</option>
-              <option value="Fizz / Tonic">Fizz / Tonic</option>
-            </select>
-          </div>
-
-          <div class="field">
-            <label>Season / Collection</label>
-            <select id="recSeason">
-              <option value="Year-Round">Year-Round</option>
-              <option value="Spring / Summer">Spring / Summer</option>
-              <option value="Fall / Winter">Fall / Winter</option>
-              <option value="Social Inspo">Social Inspo</option>
-            </select>
-          </div>
-
-          <div class="field">
-            <label>Linked Ranked Bean (Optional)</label>
-            <select id="recBean"></select>
-          </div>
-
-          <div class="field">
-            <label>Paired House Syrup (Optional)</label>
-            <select id="recSyrup"></select>
-          </div>
-
-          <div class="field form-full">
-            <label>Tasting Note / Description</label>
-            <input type="text" id="recSummary" placeholder="Warm spice aromatics balanced with velvety double espresso..." />
-          </div>
-
-          <div class="field form-full">
-            <label>Photo (Auto-cropped to 1:1 square)</label>
-            <div style="display:flex; gap:10px; align-items:center; flex-wrap:wrap;">
-              <input type="file" id="recPhotoInput" accept="image/*" onchange="handlePhotoFile(event)" />
-              <input type="hidden" id="recPhotoData" />
-              <span id="recPhotoStatus" style="font-size:12px; color:var(--ink-soft);">No photo selected</span>
-            </div>
-          </div>
-
-          <div class="field form-full">
-            <label>Ingredients (one per line) *</label>
-            <textarea id="recIngredients" required placeholder="36g double espresso (Ninja Strength 3)&#10;15ml Ginger Cardamom Cinnamon Syrup&#10;140ml oat milk&#10;Ice cubes"></textarea>
-          </div>
-
-          <div class="field form-full">
-            <label>Preparation Steps (one per line) *</label>
-            <textarea id="recSteps" required placeholder="Add house syrup to the bottom of a chilled glass.&#10;Pull a 36g double shot and swirl directly into the syrup.&#10;Fill glass with ice and top with cold oat milk."></textarea>
-          </div>
+          <div class="field form-full"><label>Drink Name *</label><input type="text" id="recTitle" required /></div>
+          <div class="field"><label>Prep Style</label><select id="recPrep"><option>Iced</option><option>Hot</option><option>Cloud / Foam</option><option>Fizz / Tonic</option></select></div>
+          <div class="field"><label>Season / Collection</label><select id="recSeason"><option>Year-Round</option><option>Spring / Summer</option><option>Fall / Winter</option><option>Social Inspo</option></select></div>
+          <div class="field"><label>Linked Ranked Bean</label><select id="recBean"></select></div>
+          <div class="field"><label>Paired House Syrup</label><select id="recSyrup"></select></div>
+          <div class="field form-full"><label>Tasting Note</label><input type="text" id="recSummary" /></div>
+          <div class="field form-full"><label>Photo (1:1 crop)</label><div style="display:flex; gap:10px; align-items:center; flex-wrap:wrap;"><input type="file" id="recPhotoInput" accept="image/*" onchange="handlePhotoFile(event)" /><input type="hidden" id="recPhotoData" /><span id="recPhotoStatus" style="font-size:12px; color:var(--ink-soft);">No photo selected</span></div></div>
+          <div class="field form-full"><label>Ingredients (one per line) *</label><textarea id="recIngredients" required></textarea></div>
+          <div class="field form-full"><label>Preparation Steps (one per line) *</label><textarea id="recSteps" required></textarea></div>
         </div>
-
-        <div class="modal-actions">
-          <button class="btn" type="button" onclick="closeModal('recipeFormModal')">Cancel</button>
-          <button class="btn btn-primary" type="submit">Save Drink</button>
-        </div>
+        <div class="modal-actions"><button class="btn" type="button" onclick="closeModal('recipeFormModal')">Cancel</button><button class="btn btn-primary" type="submit">Save Drink</button></div>
       </form>
     </div>
   </div>
 
-  <!-- ================= ADD / EDIT SYRUP MODAL ================= -->
   <div class="modal-backdrop" id="syrupFormModal">
     <div class="modal-card">
-      <div class="modal-head">
-        <h3 class="modal-title" id="syrupFormTitle">Add House Syrup</h3>
-        <button class="close-btn" type="button" onclick="closeModal('syrupFormModal')">×</button>
-      </div>
-
+      <div class="modal-head"><h3 class="modal-title" id="syrupFormTitle">Add House Syrup</h3><button class="close-btn" type="button" onclick="closeModal('syrupFormModal')">×</button></div>
       <form id="syrupForm" onsubmit="saveSyrup(event)">
-        <input type="hidden" id="syrId" />
-        <input type="hidden" id="syrOrigin" value="Coffee Book" />
+        <input type="hidden" id="syrId" /><input type="hidden" id="syrOrigin" value="Coffee Book" />
         <div class="form-grid">
-          <div class="field form-full">
-            <label>Syrup Name *</label>
-            <input type="text" id="syrName" required placeholder="e.g., Ginger Cardamom Cinnamon Syrup" />
-          </div>
-
-          <div class="field">
-            <label>Base Sugar &amp; Ratio</label>
-            <input type="text" id="syrRatio" placeholder="e.g., 1:1 Demerara &amp; Water" />
-          </div>
-
-          <div class="field">
-            <label>Shelf Life / Storage</label>
-            <input type="text" id="syrStorage" placeholder="e.g., 3 weeks refrigerated" />
-          </div>
-
-          <div class="field form-full">
-            <label>Infusion Ingredients &amp; Method *</label>
-            <textarea id="syrRecipe" required placeholder="1 cup demerara sugar, 1 cup water, 6 crushed green cardamom pods, 4 slices fresh ginger, 1 Ceylon cinnamon stick. Simmer 8 min, steep 20 min off heat, fine strain."></textarea>
-          </div>
-
-          <div class="field form-full">
-            <label>Best Pairings (Coffee &amp; Matcha)</label>
-            <input type="text" id="syrPairings" placeholder="e.g., Iced oat lattes, cortados, hojicha lattes" />
-          </div>
+          <div class="field form-full"><label>Syrup Name *</label><input type="text" id="syrName" required /></div>
+          <div class="field"><label>Base Sugar &amp; Ratio</label><input type="text" id="syrRatio" /></div>
+          <div class="field"><label>Shelf Life</label><input type="text" id="syrStorage" /></div>
+          <div class="field form-full"><label>Infusion Ingredients &amp; Method *</label><textarea id="syrRecipe" required></textarea></div>
+          <div class="field form-full"><label>Best Pairings</label><input type="text" id="syrPairings" /></div>
         </div>
-
-        <div class="modal-actions">
-          <button class="btn" type="button" onclick="closeModal('syrupFormModal')">Cancel</button>
-          <button class="btn btn-primary" type="submit">Save &amp; Sync Syrup</button>
-        </div>
+        <div class="modal-actions"><button class="btn" type="button" onclick="closeModal('syrupFormModal')">Cancel</button><button class="btn btn-primary" type="submit">Save &amp; Sync Syrup</button></div>
       </form>
     </div>
   </div>
 
-  <!-- ================= ADD / EDIT BEAN MODAL ================= -->
   <div class="modal-backdrop" id="beanFormModal">
     <div class="modal-card">
-      <div class="modal-head">
-        <h3 class="modal-title" id="beanFormTitle">Add Ranked Bean</h3>
-        <button class="close-btn" type="button" onclick="closeModal('beanFormModal')">×</button>
-      </div>
-
+      <div class="modal-head"><h3 class="modal-title" id="beanFormTitle">Add Ranked Bean</h3><button class="close-btn" type="button" onclick="closeModal('beanFormModal')">×</button></div>
       <form id="beanForm" onsubmit="saveBean(event)">
         <input type="hidden" id="beanId" />
         <div class="form-grid">
-          <div class="field">
-            <label>Roaster *</label>
-            <input type="text" id="beanRoaster" required placeholder="e.g., Sey Coffee / Counter Culture" />
-          </div>
-
-          <div class="field">
-            <label>Bean / Blend Name *</label>
-            <input type="text" id="beanName" required placeholder="e.g., Hologram / Big Trouble" />
-          </div>
-
-          <div class="field">
-            <label>Roast Level</label>
-            <select id="beanRoast">
-              <option value="Light">Light</option>
-              <option value="Medium" selected>Medium</option>
-              <option value="Dark / Espresso">Dark / Espresso</option>
-              <option value="Decaf">Decaf</option>
-            </select>
-          </div>
-
-          <div class="field">
-            <label>Origin / Process</label>
-            <input type="text" id="beanOrigin" placeholder="e.g., Ethiopia &amp; Colombia • Washed / Natural" />
-          </div>
-
-          <div class="field">
-            <label>Score (out of 10) *</label>
-            <input type="number" id="beanScore" step="0.1" min="0" max="10" required placeholder="9.2" />
-          </div>
-
-          <div class="field">
-            <label>Tasting Notes</label>
-            <input type="text" id="beanNotes" placeholder="Dark chocolate, toasted hazelnut, candied orange" />
-          </div>
-
-          <div class="form-section-label">Ninja Luxe Café Premier Dial-In Parameters</div>
-
-          <div class="field">
-            <label>Grind Setting (Starting Number)</label>
-            <input type="text" id="beanGrind" placeholder="e.g., 06 (purge 2s after changing)" />
-          </div>
-
-          <div class="field">
-            <label>Basket / Brew Mode</label>
-            <input type="text" id="beanBasket" placeholder="e.g., Double Espresso Basket" />
-          </div>
-
-          <div class="field">
-            <label>Strength &amp; Temp (_h06)</label>
-            <input type="text" id="beanTemp" placeholder="e.g., Strength ••• (3 dots) • Temp LO (_h06)" />
-          </div>
-
-          <div class="field">
-            <label>Target Yield &amp; Pull Time</label>
-            <input type="text" id="beanYield" placeholder="e.g., 1:2 (36g out) • Manual stop ~27s" />
-          </div>
-
-          <div class="field form-full">
-            <label>Puck Prep, Purge &amp; Milk Notes</label>
-            <textarea id="beanPrep" placeholder="Purge grinder after adjusting, WDT stir clumps, level tamp with calibrated tamper. Cuts cleanly through steamed oat milk."></textarea>
-          </div>
+          <div class="field"><label>Roaster *</label><input type="text" id="beanRoaster" required /></div>
+          <div class="field"><label>Bean / Blend Name *</label><input type="text" id="beanName" required /></div>
+          <div class="field"><label>Roast Level</label><select id="beanRoast"><option>Light</option><option selected>Medium</option><option>Dark / Espresso</option><option>Decaf</option></select></div>
+          <div class="field"><label>Origin / Process</label><input type="text" id="beanOrigin" /></div>
+          <div class="field"><label>Score (out of 10) *</label><input type="number" id="beanScore" step="0.1" min="0" max="10" required /></div>
+          <div class="field"><label>Tasting Notes</label><input type="text" id="beanNotes" /></div>
+          <div class="form-section-label">Ninja Luxe Café Premier Dial-In</div>
+          <div class="field"><label>Grind Setting</label><input type="text" id="beanGrind" /></div>
+          <div class="field"><label>Basket / Mode</label><input type="text" id="beanBasket" /></div>
+          <div class="field"><label>Strength &amp; Temp (_h06)</label><input type="text" id="beanTemp" /></div>
+          <div class="field"><label>Target Yield &amp; Time</label><input type="text" id="beanYield" /></div>
+          <div class="field form-full"><label>Puck Prep, Purge &amp; Milk Notes</label><textarea id="beanPrep"></textarea></div>
         </div>
-
-        <div class="modal-actions">
-          <button class="btn" type="button" onclick="closeModal('beanFormModal')">Cancel</button>
-          <button class="btn btn-primary" type="submit">Save Bean &amp; Dial-In</button>
-        </div>
+        <div class="modal-actions"><button class="btn" type="button" onclick="closeModal('beanFormModal')">Cancel</button><button class="btn btn-primary" type="submit">Save Bean &amp; Dial-In</button></div>
       </form>
     </div>
   </div>
 
-  <!-- ================= 1:1 IMAGE CROPPER MODAL ================= -->
   <div class="modal-backdrop" id="cropperModal">
     <div class="modal-card" style="max-width:420px; text-align:center;">
-      <div class="modal-head">
-        <h3 class="modal-title">Crop Square Photo</h3>
-        <button class="close-btn" type="button" onclick="closeModal('cropperModal')">×</button>
-      </div>
-      <p style="font-size:13px; color:var(--ink-muted); margin-top:0;">Drag to frame and adjust zoom for 1:1 print &amp; story cards.</p>
-      <div class="cropper-stage" id="cropperStage">
-        <img id="cropperImg" src="" alt="Crop preview" />
-      </div>
-      <div style="margin:12px 0;">
-        <label style="font-size:12px; color:var(--ink-muted);">Zoom</label>
-        <input type="range" id="cropperZoom" min="1" max="3" step="0.02" value="1" style="width:80%;" oninput="updateCropTransform()" />
-      </div>
-      <div class="modal-actions" style="justify-content:center;">
-        <button class="btn" type="button" onclick="closeModal('cropperModal')">Cancel</button>
-        <button class="btn btn-primary" type="button" onclick="applyCrop()">Apply 1:1 Crop</button>
-      </div>
+      <div class="modal-head"><h3 class="modal-title">Crop Square Photo</h3><button class="close-btn" type="button" onclick="closeModal('cropperModal')">×</button></div>
+      <div class="cropper-stage" id="cropperStage"><img id="cropperImg" src="" alt="Crop preview" /></div>
+      <div style="margin:12px 0;"><input type="range" id="cropperZoom" min="1" max="3" step="0.02" value="1" style="width:80%;" oninput="updateCropTransform()" /></div>
+      <div class="modal-actions" style="justify-content:center;"><button class="btn" type="button" onclick="closeModal('cropperModal')">Cancel</button><button class="btn btn-primary" type="button" onclick="applyCrop()">Apply 1:1 Crop</button></div>
     </div>
   </div>
 
-  <!-- ================= LIGHTBOX ================= -->
-  <div class="lightbox" id="lightbox" onclick="this.classList.remove('open')">
-    <img id="lightboxImg" src="" alt="Full screen drink photo" />
-  </div>
-
+  <div class="lightbox" id="lightbox" onclick="this.classList.remove('open')"><img id="lightboxImg" src="" alt="Full screen drink photo" /></div>
   <div class="toast" id="toast"></div>
 
   <script>
-    /* ==========================================================================
-       CONFIGURATION & NAMESPACED STORAGE
-       ========================================================================== */
     const API_URL = "https://script.google.com/macros/s/AKfycbxTTsJ3YtaEyAyQIcvI_imObzfQGkjtt3Hczfzuxbisvu-dbsNMoD85G11hdk42MNd8/exec";
     const APP_ORIGIN = "Coffee Book";
+    const LS_KEYS = { recipes: "rohit_coffee_recipes_v1", beans: "rohit_coffee_beans_v1", syrups: "rohit_coffee_syrups_v1" };
 
-    const LS_KEYS = {
-      recipes: "rohit_coffee_recipes_v1",
-      beans:   "rohit_coffee_beans_v1",
-      syrups:  "rohit_coffee_syrups_v1"
-    };
-
-    /* ==========================================================================
-       STARTER DATA (Merged safely by name/id; never overwrites live records)
-       ========================================================================== */
     const STARTER_SYRUPS = [
-      {
-        id: "syr_ginger_cardamom",
-        name: "Ginger Cardamom Cinnamon Syrup",
-        ratio: "1:1 Demerara & Water",
-        storage: "3 weeks refrigerated",
-        recipe: "1 cup demerara sugar, 1 cup water, 6 crushed green cardamom pods, 4 coins fresh ginger, 1 Ceylon cinnamon stick. Simmer 8 minutes, steep 20 minutes off heat, fine strain.",
-        pairings: "Iced oat lattes, cortados, hojicha & matcha lattes",
-        origin: "Coffee Book"
-      },
-      {
-        id: "syr_blackberry_vanilla",
-        name: "Blackberry Vanilla Bean Syrup",
-        ratio: "1:1 Cane Sugar & Water",
-        storage: "2 weeks refrigerated",
-        recipe: "1 cup fresh blackberries, 1 cup cane sugar, 1 cup water, ½ split vanilla bean. Gently muddle berries, simmer 10 minutes, strain through fine mesh without pressing seeds.",
-        pairings: "Espresso tonics, iced matcha clouds, cold brew",
-        origin: "Matcha Book"
-      }
+      { id: "syr_ginger_cardamom", name: "Ginger Cardamom Cinnamon Syrup", ratio: "1:1 Demerara & Water", storage: "3 weeks refrigerated", recipe: "Simmer demerara sugar, water, crushed green cardamom, fresh ginger, and cinnamon stick; steep 20 min and fine strain.", pairings: "Iced oat lattes, cortados, hojicha & matcha lattes", origin: "Coffee Book" },
+      { id: "syr_blackberry_vanilla", name: "Blackberry Vanilla Bean Syrup", ratio: "1:1 Cane Sugar & Water", storage: "2 weeks refrigerated", recipe: "Simmer blackberries, cane sugar, water, and vanilla bean; strain gently without pressing seeds.", pairings: "Espresso tonics, iced matcha clouds, cold brew", origin: "Matcha Book" }
     ];
 
     const STARTER_BEANS = [
-      {
-        id: "bean_counter_culture_big_trouble",
-        roaster: "Counter Culture",
-        name: "Big Trouble",
-        roast: "Medium",
-        origin: "Latin America • Washed & Natural",
-        score: 9.1,
-        notes: "Caramel, roasted hazelnut, dark cocoa, low acidity",
-        grind: "06 (purge 2s after changing)",
-        basket: "Double Espresso Basket",
-        temp: "Strength ••• (3 dots) • Temp LO (_h06)",
-        yield: "1:2 (36g out) • Manual stop ~27s",
-        prep: "Purge grinder after grind shift, WDT stir clumps, level tamp. Lowering _h06 to LO eliminates roast bitterness while keeping syrupy body."
-      },
-      {
-        id: "bean_sey_washed_ethiopia",
-        roaster: "SEY Coffee",
-        name: "Worka Sakaro",
-        roast: "Light",
-        origin: "Gedeb, Ethiopia • Washed",
-        score: 9.4,
-        notes: "Bergamot, white peach, jasmine blossom",
-        grind: "04–05 (fine end)",
-        basket: "Double Espresso Basket",
-        temp: "Strength ••• (3 dots) • Temp HI (_h06)",
-        yield: "1:2.2 (40g out) • 29–32s",
-        prep: "High temp extracts floral clarity in light roasts. Pre-heat portafilter with a blank water flush before dosing."
-      }
+      { id: "bean_counter_culture_big_trouble", roaster: "Counter Culture", name: "Big Trouble", roast: "Medium", origin: "Latin America • Washed & Natural", score: 9.1, notes: "Caramel, roasted hazelnut, dark cocoa", grind: "06 (purge 2s)", basket: "Double Espresso Basket", temp: "Strength ••• • LO (_h06)", yield: "1:2 (36g) • ~27s", prep: "Purge after grind shift, WDT stir, level tamp." },
+      { id: "bean_sey_washed_ethiopia", roaster: "SEY Coffee", name: "Worka Sakaro", roast: "Light", origin: "Gedeb, Ethiopia • Washed", score: 9.4, notes: "Bergamot, white peach, jasmine", grind: "04–05", basket: "Double Espresso Basket", temp: "Strength ••• • HI (_h06)", yield: "1:2.2 (40g) • ~30s", prep: "Pre-heat portafilter with blank flush." }
     ];
 
     const STARTER_RECIPES = [
-      {
-        id: "rec_ginger_cardamom_latte",
-        title: "Iced Ginger Cardamom Oat Latte",
-        prep: "Iced",
-        season: "Fall / Winter",
-        beanId: "bean_counter_culture_big_trouble",
-        syrupName: "Ginger Cardamom Cinnamon Syrup",
-        summary: "Warm ginger and green cardamom bloomed directly under a 36g double espresso shot over cold oat milk.",
-        ingredients: [
-          "36g double espresso (Strength •••, LO temp)",
-          "18ml Ginger Cardamom Cinnamon Syrup",
-          "140ml barista oat milk",
-          "Cubed ice"
-        ],
-        steps: [
-          "Add 18ml Ginger Cardamom Cinnamon Syrup to the bottom of a 12oz glass.",
-          "Pull a 36g double espresso shot (~27s) directly into the glass and swirl to bloom the spices.",
-          "Fill the glass with cubed ice and pour over 140ml cold oat milk."
-        ],
-        photo: ""
-      },
-      {
-        id: "rec_blackberry_espresso_fizz",
-        title: "Blackberry Vanilla Espresso Tonic",
-        prep: "Fizz / Tonic",
-        season: "Spring / Summer",
-        beanId: "bean_sey_washed_ethiopia",
-        syrupName: "Blackberry Vanilla Bean Syrup",
-        summary: "Bright Ethiopian espresso floated over sparkling tonic water and house blackberry vanilla syrup.",
-        ingredients: [
-          "36g double espresso (chilled slightly over a metal spoon)",
-          "15ml Blackberry Vanilla Bean Syrup",
-          "150ml chilled Fever-Tree Indian Tonic",
-          "Expressed lemon peel & ice"
-        ],
-        steps: [
-          "Stir 15ml Blackberry Vanilla Bean Syrup with ice in a tall glass.",
-          "Top gently with 150ml chilled tonic water to preserve carbonation.",
-          "Slowly pour the espresso over the back of a spoon to create a layered crema float."
-        ],
-        photo: ""
-      }
+      { id: "rec_ginger_cardamom_latte", title: "Iced Ginger Cardamom Oat Latte", prep: "Iced", season: "Fall / Winter", beanId: "bean_counter_culture_big_trouble", syrupName: "Ginger Cardamom Cinnamon Syrup", summary: "Warm spice syrup bloomed under a 36g double shot over cold oat milk.", ingredients: ["36g double espresso", "18ml Ginger Cardamom Cinnamon Syrup", "140ml barista oat milk", "Ice"], steps: ["Add syrup to glass.", "Pull espresso and swirl.", "Top with ice and oat milk."], photo: "" },
+      { id: "rec_blackberry_espresso_fizz", title: "Blackberry Vanilla Espresso Tonic", prep: "Fizz / Tonic", season: "Spring / Summer", beanId: "bean_sey_washed_ethiopia", syrupName: "Blackberry Vanilla Bean Syrup", summary: "Bright espresso floated over tonic water and house blackberry syrup.", ingredients: ["36g double espresso", "15ml Blackberry Vanilla Bean Syrup", "150ml chilled tonic", "Ice"], steps: ["Stir syrup and ice.", "Pour tonic.", "Float espresso over spoon."], photo: "" }
     ];
 
-    /* ==========================================================================
-       STATE
-       ========================================================================== */
-    let recipes = [];
-    let syrups  = [];
-    let beans   = [];
-
-    let filterPrep   = "All";
-    let filterSeason = "All";
-    let filterRoast  = "All";
-    let activeDetailId = null;
-
-    // Cropper state
+    let recipes = [], syrups = [], beans = [];
+    let filterPrep = "All", filterSeason = "All", filterRoast = "All", activeDetailId = null;
     let cropImgObj = new Image();
     let cropState = { x: 0, y: 0, scale: 1, baseScale: 1, dragging: false, startX: 0, startY: 0 };
 
-    /* ==========================================================================
-       SAFE MERGE / UPSERT HELPERS (Protects live sheet records)
-       ========================================================================== */
-    function normalizeKey(str) {
-      return String(str || "").trim().toLowerCase();
-    }
+    const normalizeKey = s => String(s || "").trim().toLowerCase();
+    const escapeHtml = s => String(s || "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+    const getBeanById = id => beans.find(b => b.id === id) || null;
 
     function upsertByName(liveList, incomingList, keyField = "name") {
       const map = new Map();
-      (liveList || []).forEach(item => {
-        const k = normalizeKey(item[keyField] || item.title || item.id);
-        if (k) map.set(k, item);
-      });
-      (incomingList || []).forEach(item => {
-        const k = normalizeKey(item[keyField] || item.title || item.id);
-        if (k && !map.has(k)) {
-          map.set(k, item);
-        }
-      });
+      (liveList || []).forEach(item => { const k = normalizeKey(item[keyField] || item.title || item.id); if (k) map.set(k, item); });
+      (incomingList || []).forEach(item => { const k = normalizeKey(item[keyField] || item.title || item.id); if (k && !map.has(k)) map.set(k, item); });
       return Array.from(map.values());
     }
 
     function loadLocalState() {
       try {
-        const r = JSON.parse(localStorage.getItem(LS_KEYS.recipes) || "null");
-        const b = JSON.parse(localStorage.getItem(LS_KEYS.beans) || "null");
-        const s = JSON.parse(localStorage.getItem(LS_KEYS.syrups) || "null");
-
-        recipes = Array.isArray(r) && r.length ? r : [...STARTER_RECIPES];
-        beans   = Array.isArray(b) && b.length ? b : [...STARTER_BEANS];
-        syrups  = Array.isArray(s) && s.length ? s : [...STARTER_SYRUPS];
-      } catch (e) {
-        recipes = [...STARTER_RECIPES];
-        beans   = [...STARTER_BEANS];
-        syrups  = [...STARTER_SYRUPS];
-      }
+        recipes = JSON.parse(localStorage.getItem(LS_KEYS.recipes) || "null") || [...STARTER_RECIPES];
+        beans   = JSON.parse(localStorage.getItem(LS_KEYS.beans) || "null") || [...STARTER_BEANS];
+        syrups  = JSON.parse(localStorage.getItem(LS_KEYS.syrups) || "null") || [...STARTER_SYRUPS];
+      } catch { recipes = [...STARTER_RECIPES]; beans = [...STARTER_BEANS]; syrups = [...STARTER_SYRUPS]; }
       saveLocalState();
     }
 
@@ -1626,788 +891,247 @@
       localStorage.setItem(LS_KEYS.syrups, JSON.stringify(syrups));
     }
 
-    /* ==========================================================================
-       APPS SCRIPT TWO-WAY SYNC
-       ========================================================================== */
     function setSyncUI(state, label) {
-      const dot = document.getElementById("syncDot");
-      const txt = document.getElementById("syncText");
-      dot.className = "sync-dot" + (state === "syncing" ? " syncing" : state === "offline" ? " offline" : "");
-      txt.textContent = label;
+      document.getElementById("syncDot").className = "sync-dot" + (state === "syncing" ? " syncing" : state === "offline" ? " offline" : "");
+      document.getElementById("syncText").textContent = label;
     }
 
     async function syncFromCloud() {
       setSyncUI("syncing", "Syncing...");
       try {
         const res = await fetch(`${API_URL}?book=coffee&t=${Date.now()}`);
-        if (!res.ok) throw new Error("HTTP " + res.status);
         const data = await res.json();
-
-        // 1. Shared Syrups: merge all sheet syrups (never hide Matcha Book syrups)
         const remoteSyrups = Array.isArray(data.syrups) ? data.syrups.map(s => ({
           id: s.id || "syr_" + normalizeKey(s.name).replace(/\W+/g, "_"),
-          name: s.name || "",
-          ratio: s.ratio || "",
-          storage: s.storage || "",
-          recipe: s.recipe || s.notes || "",
-          pairings: s.pairings || "",
-          origin: s.origin || s.source || "Matcha Book"
+          name: s.name || "", ratio: s.ratio || "", storage: s.yield_note || s.storage || "",
+          recipe: s.ingredients || s.recipe || "", pairings: s.steps || s.pairings || "",
+          origin: s.origin || "Matcha Book"
         })).filter(s => s.name) : [];
-
-        if (remoteSyrups.length > 0) {
-          // Live sheet records take priority; keep any unsynced local syrups
-          syrups = upsertByName(remoteSyrups, syrups, "name");
-        }
-
-        // 2. Coffee Recipes (isolated from Sindu's matcha recipes)
-        const remoteRecipes = Array.isArray(data.coffee_recipes) ? data.coffee_recipes : [];
-        if (remoteRecipes.length > 0) {
-          recipes = upsertByName(remoteRecipes, recipes, "title");
-        }
-
-        // 3. Coffee Beans (isolated from Sindu's matcha powders)
-        const remoteBeans = Array.isArray(data.coffee_beans) ? data.coffee_beans : [];
-        if (remoteBeans.length > 0) {
-          beans = upsertByName(remoteBeans, beans, "name");
-        }
-
-        saveLocalState();
-        renderAll();
-        setSyncUI("ok", "Synced");
-      } catch (err) {
-        console.warn("Cloud sync fallback to local:", err);
-        setSyncUI("offline", "Local Mode");
-      }
+        if (remoteSyrups.length) syrups = upsertByName(remoteSyrups, syrups, "name");
+        if (Array.isArray(data.coffee_recipes) && data.coffee_recipes.length) recipes = upsertByName(data.coffee_recipes, recipes, "title");
+        if (Array.isArray(data.coffee_beans) && data.coffee_beans.length) beans = upsertByName(data.coffee_beans, beans, "name");
+        saveLocalState(); renderAll(); setSyncUI("ok", "Synced");
+      } catch { setSyncUI("offline", "Local Mode"); }
     }
 
     async function pushToCloud(payload) {
       setSyncUI("syncing", "Saving...");
       try {
-        await fetch(API_URL, {
-          method: "POST",
-          mode: "no-cors",
-          headers: { "Content-Type": "text/plain;charset=utf-8" },
-          body: JSON.stringify({
-            ...payload,
-            origin: APP_ORIGIN,
-            updatedAt: new Date().toISOString()
-          })
-        });
+        await fetch(API_URL, { method: "POST", mode: "no-cors", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify({ ...payload, origin: APP_ORIGIN }) });
         setSyncUI("ok", "Synced");
-      } catch (err) {
-        console.warn("Cloud write error:", err);
-        setSyncUI("offline", "Saved Locally");
-      }
+      } catch { setSyncUI("offline", "Saved Locally"); }
     }
 
-    /* ==========================================================================
-       RENDERING: CHAPTER I — DRINK INDEX
-       ========================================================================== */
-    function setPrepFilter(val, btn) {
-      filterPrep = val;
-      document.querySelectorAll("#prepFilterRow .chip").forEach(c => c.classList.remove("active"));
-      btn.classList.add("active");
-      renderDrinks();
-    }
-
-    function setSeasonFilter(val, btn) {
-      filterSeason = val;
-      document.querySelectorAll("#seasonFilterRow .chip").forEach(c => c.classList.remove("active"));
-      btn.classList.add("active");
-      renderDrinks();
-    }
-
-    function getBeanById(id) {
-      return beans.find(b => b.id === id) || null;
-    }
+    function setPrepFilter(v, btn) { filterPrep = v; document.querySelectorAll("#prepFilterRow .chip").forEach(c => c.classList.remove("active")); btn.classList.add("active"); renderDrinks(); }
+    function setSeasonFilter(v, btn) { filterSeason = v; document.querySelectorAll("#seasonFilterRow .chip").forEach(c => c.classList.remove("active")); btn.classList.add("active"); renderDrinks(); }
+    function setRoastFilter(v, btn) { filterRoast = v; document.querySelectorAll("#roastFilterRow .chip").forEach(c => c.classList.remove("active")); btn.classList.add("active"); renderBeans(); }
 
     function renderDrinks() {
-      const grid = document.getElementById("recipeGrid");
       const q = normalizeKey(document.getElementById("drinkSearch").value);
-
-      const filtered = recipes.filter(r => {
-        if (filterPrep !== "All" && r.prep !== filterPrep) return false;
-        if (filterSeason !== "All" && r.season !== filterSeason) return false;
-        if (!q) return true;
+      const list = recipes.filter(r => (filterPrep === "All" || r.prep === filterPrep) && (filterSeason === "All" || r.season === filterSeason) && (!q || JSON.stringify(r).toLowerCase().includes(q)));
+      document.getElementById("recipeGrid").innerHTML = list.map(r => {
         const bean = getBeanById(r.beanId);
-        const hay = [
-          r.title, r.summary, r.syrupName,
-          bean ? `${bean.roaster} ${bean.name}` : "",
-          ...(r.ingredients || [])
-        ].join(" ").toLowerCase();
-        return hay.includes(q);
-      });
-
-      if (!filtered.length) {
-        grid.innerHTML = `<p style="color:var(--ink-muted); grid-column:1/-1;">No matching drinks found. Adjust filters or add a new coffee creation.</p>`;
-        return;
-      }
-
-      grid.innerHTML = filtered.map(r => {
-        const bean = getBeanById(r.beanId);
-        // Bean name ONLY in italics under title — NEVER leak bean score
-        const beanLine = bean ? `${escapeHtml(bean.roaster)} — ${escapeHtml(bean.name)}` : (r.syrupName ? `House Syrup: ${escapeHtml(r.syrupName)}` : "House Espresso Build");
-
-        return `
-          <article class="recipe-card" onclick="openDetailModal('${r.id}')">
-            <div class="recipe-thumb">
-              ${r.photo
-                ? `<img src="${r.photo}" alt="${escapeHtml(r.title)}" loading="lazy" />`
-                : `<div class="recipe-thumb-placeholder">
-                     <div style="font-family:var(--serif); font-size:1.3rem; font-style:italic;">${escapeHtml(r.prep)}</div>
-                     <div style="font-size:11px; margin-top:4px;">Tap to view or add photo</div>
-                   </div>`
-              }
-              <div class="recipe-badges">
-                <span class="badge">${escapeHtml(r.prep)}</span>
-                <span class="badge badge-sage">${escapeHtml(r.season)}</span>
-              </div>
-            </div>
-            <div class="recipe-body">
-              <h3 class="recipe-title">${escapeHtml(r.title)}</h3>
-              <div class="recipe-bean-sub">${beanLine}</div>
-              <p class="recipe-summary">${escapeHtml(r.summary || "")}</p>
-              <div class="recipe-footer">
-                <span>${r.syrupName ? "Syrup: " + escapeHtml(r.syrupName) : "Unsweetened / Classic"}</span>
-                <span>Open →</span>
-              </div>
-            </div>
-          </article>
-        `;
-      }).join("");
+        const sub = bean ? `${escapeHtml(bean.roaster)} — ${escapeHtml(bean.name)}` : (r.syrupName ? `Syrup: ${escapeHtml(r.syrupName)}` : "House Espresso Build");
+        return `<article class="recipe-card" onclick="openDetailModal('${r.id}')"><div class="recipe-thumb">${r.photo ? `<img src="${r.photo}" alt="${escapeHtml(r.title)}" loading="lazy" />` : `<div class="recipe-thumb-placeholder"><div style="font-family:var(--serif);font-size:1.3rem;font-style:italic;">${escapeHtml(r.prep)}</div></div>`}<div class="recipe-badges"><span class="badge">${escapeHtml(r.prep)}</span><span class="badge badge-sage">${escapeHtml(r.season)}</span></div></div><div class="recipe-body"><h3 class="recipe-title">${escapeHtml(r.title)}</h3><div class="recipe-bean-sub">${sub}</div><p class="recipe-summary">${escapeHtml(r.summary || "")}</p><div class="recipe-footer"><span>${r.syrupName ? "Syrup: " + escapeHtml(r.syrupName) : "Classic"}</span><span>Open →</span></div></div></article>`;
+      }).join("") || `<p style="color:var(--ink-muted);grid-column:1/-1;">No matching drinks found.</p>`;
     }
 
-    /* ==========================================================================
-       RENDERING: CHAPTER II — SYRUP APOTHECARY
-       ========================================================================== */
     function renderSyrups() {
-      const grid = document.getElementById("syrupGrid");
-      grid.innerHTML = syrups.map(s => {
-        const pairCount = recipes.filter(r => normalizeKey(r.syrupName) === normalizeKey(s.name)).length;
-        const isCoffeeOrigin = normalizeKey(s.origin).includes("coffee");
-        const originLabel = s.origin || "Matcha Book";
-
-        return `
-          <div class="syrup-card">
-            <div class="syrup-top">
-              <h3 class="syrup-name">${escapeHtml(s.name)}</h3>
-              <span class="origin-tag ${isCoffeeOrigin ? "origin-coffee" : "origin-matcha"}">${escapeHtml(originLabel)}</span>
-            </div>
-            <div class="syrup-ratio">${escapeHtml(s.ratio || "1:1 House Infusion")} ${s.storage ? "• " + escapeHtml(s.storage) : ""}</div>
-            <p class="syrup-notes">${escapeHtml(s.recipe || "")}</p>
-            ${s.pairings ? `<div style="font-size:12.5px; color:var(--ink);"><strong>Pairs with:</strong> ${escapeHtml(s.pairings)}</div>` : ""}
-            <div class="syrup-meta">
-              <span>${pairCount} coffee ${pairCount === 1 ? "pairing" : "pairings"}</span>
-              <div style="display:flex; gap:6px;">
-                <button class="btn btn-sm" type="button" onclick="openSyrupModal('${s.id}')">Edit</button>
-                <button class="btn btn-sm btn-danger" type="button" onclick="deleteSyrup('${s.id}')">Delete</button>
-              </div>
-            </div>
-          </div>
-        `;
+      document.getElementById("syrupGrid").innerHTML = syrups.map(s => {
+        const count = recipes.filter(r => normalizeKey(r.syrupName) === normalizeKey(s.name)).length;
+        const isCoffee = normalizeKey(s.origin).includes("coffee");
+        return `<div class="syrup-card"><div class="syrup-top"><h3 class="syrup-name">${escapeHtml(s.name)}</h3><span class="origin-tag ${isCoffee ? "origin-coffee" : "origin-matcha"}">${escapeHtml(s.origin || "Matcha Book")}</span></div><div class="syrup-ratio">${escapeHtml(s.ratio || "1:1 Infusion")} ${s.storage ? "• " + escapeHtml(s.storage) : ""}</div><p class="syrup-notes">${escapeHtml(s.recipe || "")}</p>${s.pairings ? `<div style="font-size:12.5px;"><strong>Pairs with:</strong> ${escapeHtml(s.pairings)}</div>` : ""}<div class="syrup-meta"><span>${count} ${count === 1 ? "pairing" : "pairings"}</span><div style="display:flex;gap:6px;"><button class="btn btn-sm" type="button" onclick="openSyrupModal('${s.id}')">Edit</button><button class="btn btn-sm btn-danger" type="button" onclick="deleteSyrup('${s.id}')">Delete</button></div></div></div>`;
       }).join("");
     }
 
-    /* ==========================================================================
-       RENDERING: CHAPTER III — BEAN RANKINGS & NINJA LUXE CAFÉ DIAL-IN
-       ========================================================================== */
-    function setRoastFilter(val, btn) {
-      filterRoast = val;
-      document.querySelectorAll("#roastFilterRow .chip").forEach(c => c.classList.remove("active"));
-      btn.classList.add("active");
-      renderBeans();
-    }
-
-    function moveBean(index, delta) {
-      const target = index + delta;
+    function moveBean(idx, delta) {
+      const target = idx + delta;
       if (target < 0 || target >= beans.length) return;
-      const [moved] = beans.splice(index, 1);
+      const [moved] = beans.splice(idx, 1);
       beans.splice(target, 0, moved);
-      saveLocalState();
-      renderBeans();
+      saveLocalState(); renderBeans();
       pushToCloud({ sheet: "coffee_beans", action: "reorder", items: beans });
-      showToast("Updated bean leaderboard order");
     }
 
     function renderBeans() {
-      const list = document.getElementById("beanList");
-      const filtered = beans
-        .map((b, idx) => ({ b, idx }))
-        .filter(({ b }) => filterRoast === "All" || b.roast === filterRoast);
-
-      if (!filtered.length) {
-        list.innerHTML = `<p style="color:var(--ink-muted);">No beans ranked in this roast category yet.</p>`;
-        return;
-      }
-
-      list.innerHTML = filtered.map(({ b, idx }) => {
-        const linkedCount = recipes.filter(r => r.beanId === b.id).length;
-        return `
-          <div class="bean-card">
-            <div class="bean-header">
-              <div class="bean-rank-wrap">
-                <div class="rank-badge">#${idx + 1}</div>
-                <div>
-                  <h3 class="bean-title">${escapeHtml(b.roaster)} — ${escapeHtml(b.name)}</h3>
-                  <div class="bean-sub">${escapeHtml(b.roast)} Roast ${b.origin ? "• " + escapeHtml(b.origin) : ""} ${b.notes ? "• " + escapeHtml(b.notes) : ""}</div>
-                </div>
-              </div>
-              <div class="bean-score-box">
-                <span class="bean-score">${Number(b.score || 0).toFixed(1)} / 10</span>
-                <button class="btn btn-sm" type="button" onclick="moveBean(${idx}, -1)" ${idx === 0 ? "disabled" : ""} title="Move up">↑</button>
-                <button class="btn btn-sm" type="button" onclick="moveBean(${idx}, 1)" ${idx === beans.length - 1 ? "disabled" : ""} title="Move down">↓</button>
-              </div>
-            </div>
-
-            <div class="ninja-panel">
-              <div class="ninja-panel-title">Ninja Luxe Café Premier — Dial-In Guide</div>
-              <div class="ninja-grid">
-                <div class="ninja-spec">
-                  <span class="ninja-spec-label">Grind Setting</span>
-                  <span class="ninja-spec-val">${escapeHtml(b.grind || "06")}</span>
-                </div>
-                <div class="ninja-spec">
-                  <span class="ninja-spec-label">Basket / Mode</span>
-                  <span class="ninja-spec-val">${escapeHtml(b.basket || "Double Espresso")}</span>
-                </div>
-                <div class="ninja-spec">
-                  <span class="ninja-spec-label">Strength &amp; Temp</span>
-                  <span class="ninja-spec-val">${escapeHtml(b.temp || "Strength ••• • LO (_h06)")}</span>
-                </div>
-                <div class="ninja-spec">
-                  <span class="ninja-spec-label">Target Yield &amp; Time</span>
-                  <span class="ninja-spec-val">${escapeHtml(b.yield || "1:2 (36g) • 27–30s")}</span>
-                </div>
-              </div>
-              ${b.prep ? `<div class="ninja-prep-note"><strong>Puck Prep &amp; Milk Notes:</strong> ${escapeHtml(b.prep)}</div>` : ""}
-            </div>
-
-            <div class="bean-footer">
-              <span style="font-size:12.5px; color:var(--ink-soft);">Linked in ${linkedCount} ${linkedCount === 1 ? "drink recipe" : "drink recipes"}</span>
-              <div style="display:flex; gap:8px;">
-                <button class="btn btn-sm" type="button" onclick="openBeanModal('${b.id}')">Edit Dial-In</button>
-                <button class="btn btn-sm btn-danger" type="button" onclick="deleteBean('${b.id}')">Delete</button>
-              </div>
-            </div>
-          </div>
-        `;
-      }).join("");
+      const rows = beans.map((b, idx) => ({ b, idx })).filter(({ b }) => filterRoast === "All" || b.roast === filterRoast);
+      document.getElementById("beanList").innerHTML = rows.map(({ b, idx }) => {
+        const count = recipes.filter(r => r.beanId === b.id).length;
+        return `<div class="bean-card"><div class="bean-header"><div class="bean-rank-wrap"><div class="rank-badge">#${idx + 1}</div><div><h3 class="bean-title">${escapeHtml(b.roaster)} — ${escapeHtml(b.name)}</h3><div class="bean-sub">${escapeHtml(b.roast)} Roast ${b.origin ? "• " + escapeHtml(b.origin) : ""} ${b.notes ? "• " + escapeHtml(b.notes) : ""}</div></div></div><div class="bean-score-box"><span class="bean-score">${Number(b.score || 0).toFixed(1)} / 10</span><button class="btn btn-sm" type="button" onclick="moveBean(${idx},-1)" ${idx===0?"disabled":""}>↑</button><button class="btn btn-sm" type="button" onclick="moveBean(${idx},1)" ${idx===beans.length-1?"disabled":""}>↓</button></div></div><div class="ninja-panel"><div class="ninja-panel-title">Ninja Luxe Café Premier — Dial-In Guide</div><div class="ninja-grid"><div class="ninja-spec"><span class="ninja-spec-label">Grind Setting</span><span class="ninja-spec-val">${escapeHtml(b.grind || "06")}</span></div><div class="ninja-spec"><span class="ninja-spec-label">Basket / Mode</span><span class="ninja-spec-val">${escapeHtml(b.basket || "Double Espresso")}</span></div><div class="ninja-spec"><span class="ninja-spec-label">Strength &amp; Temp</span><span class="ninja-spec-val">${escapeHtml(b.temp || "LO (_h06)")}</span></div><div class="ninja-spec"><span class="ninja-spec-label">Yield &amp; Time</span><span class="ninja-spec-val">${escapeHtml(b.yield || "1:2 • ~27s")}</span></div></div>${b.prep ? `<div class="ninja-prep-note"><strong>Prep Notes:</strong> ${escapeHtml(b.prep)}</div>` : ""}</div><div class="bean-footer"><span style="font-size:12.5px;color:var(--ink-soft);">Linked in ${count} ${count===1?"drink":"drinks"}</span><div style="display:flex;gap:8px;"><button class="btn btn-sm" type="button" onclick="openBeanModal('${b.id}')">Edit Dial-In</button><button class="btn btn-sm btn-danger" type="button" onclick="deleteBean('${b.id}')">Delete</button></div></div></div>`;
+      }).join("") || `<p style="color:var(--ink-muted);">No beans in this roast filter.</p>`;
     }
 
-    function renderAll() {
-      renderDrinks();
-      renderSyrups();
-      renderBeans();
-    }
+    function renderAll() { renderDrinks(); renderSyrups(); renderBeans(); }
 
-    /* ==========================================================================
-       MODALS: RECIPE DETAIL, ADD/EDIT, DELETE
-       ========================================================================== */
     function openDetailModal(id) {
-      const r = recipes.find(item => item.id === id);
-      if (!r) return;
-      activeDetailId = id;
-
+      const r = recipes.find(x => x.id === id); if (!r) return; activeDetailId = id;
       const bean = getBeanById(r.beanId);
       document.getElementById("detailBadges").textContent = `${r.prep} • ${r.season}`;
       document.getElementById("detailTitle").textContent = r.title;
-      // Italic subheading shows bean name only (no score)
       document.getElementById("detailBeanSub").textContent = bean ? `${bean.roaster} — ${bean.name}` : "";
       document.getElementById("detailDescription").textContent = r.summary || "";
-
-      const photoWrap = document.getElementById("detailPhotoWrap");
-      const photoImg  = document.getElementById("detailPhotoImg");
-      if (r.photo) {
-        photoWrap.style.display = "block";
-        photoImg.src = r.photo;
-      } else {
-        photoWrap.style.display = "none";
-      }
-
-      const syrupTag = document.getElementById("detailSyrupTag");
-      syrupTag.innerHTML = r.syrupName
-        ? `<span class="origin-tag origin-coffee">Paired Syrup: ${escapeHtml(r.syrupName)}</span>`
-        : "";
-
-      const brewHint = document.getElementById("detailBrewHint");
-      if (bean) {
-        brewHint.style.display = "block";
-        brewHint.innerHTML = `
-          <span class="ninja-spec-label">Ninja Luxe Café Dial-In for ${escapeHtml(bean.name)}</span>
-          <span class="ninja-spec-val">Grind ${escapeHtml(bean.grind)} • ${escapeHtml(bean.temp)} • ${escapeHtml(bean.yield)}</span>
-        `;
-      } else {
-        brewHint.style.display = "none";
-      }
-
+      const wrap = document.getElementById("detailPhotoWrap");
+      if (r.photo) { wrap.style.display = "block"; document.getElementById("detailPhotoImg").src = r.photo; } else wrap.style.display = "none";
+      document.getElementById("detailSyrupTag").innerHTML = r.syrupName ? `<span class="origin-tag origin-coffee">Paired Syrup: ${escapeHtml(r.syrupName)}</span>` : "";
+      const hint = document.getElementById("detailBrewHint");
+      if (bean) { hint.style.display = "block"; hint.innerHTML = `<span class="ninja-spec-label">Ninja Dial-In (${escapeHtml(bean.name)})</span><span class="ninja-spec-val">Grind ${escapeHtml(bean.grind)} • ${escapeHtml(bean.temp)} • ${escapeHtml(bean.yield)}</span>`; } else hint.style.display = "none";
       document.getElementById("detailIngredients").innerHTML = (r.ingredients || []).map(i => `<li>${escapeHtml(i)}</li>`).join("");
       document.getElementById("detailSteps").innerHTML = (r.steps || []).map(s => `<li>${escapeHtml(s)}</li>`).join("");
-
-      document.getElementById("detailEditBtn").onclick = () => {
-        closeModal("detailModal");
-        openRecipeModal(r.id);
-      };
+      document.getElementById("detailEditBtn").onclick = () => { closeModal("detailModal"); openRecipeModal(r.id); };
       document.getElementById("detailDeleteBtn").onclick = () => deleteRecipe(r.id);
-
       openModal("detailModal");
     }
 
-    function openLightbox() {
-      const src = document.getElementById("detailPhotoImg").src;
-      if (!src) return;
-      document.getElementById("lightboxImg").src = src;
-      document.getElementById("lightbox").classList.add("open");
-    }
+    function openLightbox() { const s = document.getElementById("detailPhotoImg").src; if (!s) return; document.getElementById("lightboxImg").src = s; document.getElementById("lightbox").classList.add("open"); }
 
-    function populateRecipeDropdowns(selectedBeanId = "", selectedSyrupName = "") {
-      const beanSel = document.getElementById("recBean");
-      beanSel.innerHTML = `<option value="">— None / General Espresso —</option>` +
-        beans.map(b => `<option value="${b.id}" ${b.id === selectedBeanId ? "selected" : ""}>${escapeHtml(b.roaster)} — ${escapeHtml(b.name)}</option>`).join("");
-
-      const syrSel = document.getElementById("recSyrup");
-      syrSel.innerHTML = `<option value="">— None / Unsweetened —</option>` +
-        syrups.map(s => `<option value="${escapeHtml(s.name)}" ${normalizeKey(s.name) === normalizeKey(selectedSyrupName) ? "selected" : ""}>${escapeHtml(s.name)}</option>`).join("");
+    function populateRecipeDropdowns(bId = "", sName = "") {
+      document.getElementById("recBean").innerHTML = `<option value="">— None —</option>` + beans.map(b => `<option value="${b.id}" ${b.id===bId?"selected":""}>${escapeHtml(b.roaster)} — ${escapeHtml(b.name)}</option>`).join("");
+      document.getElementById("recSyrup").innerHTML = `<option value="">— None —</option>` + syrups.map(s => `<option value="${escapeHtml(s.name)}" ${normalizeKey(s.name)===normalizeKey(sName)?"selected":""}>${escapeHtml(s.name)}</option>`).join("");
     }
 
     function openRecipeModal(id = null) {
-      const form = document.getElementById("recipeForm");
-      form.reset();
-      document.getElementById("recId").value = "";
-      document.getElementById("recPhotoData").value = "";
-      document.getElementById("recPhotoStatus").textContent = "No photo selected";
-
+      document.getElementById("recipeForm").reset(); document.getElementById("recId").value = ""; document.getElementById("recPhotoData").value = ""; document.getElementById("recPhotoStatus").textContent = "No photo selected";
       if (id) {
-        const r = recipes.find(item => item.id === id);
-        if (!r) return;
+        const r = recipes.find(x => x.id === id); if (!r) return;
         document.getElementById("recipeFormTitle").textContent = "Edit Drink Recipe";
-        document.getElementById("recId").value = r.id;
-        document.getElementById("recTitle").value = r.title;
-        document.getElementById("recPrep").value = r.prep;
-        document.getElementById("recSeason").value = r.season;
-        document.getElementById("recSummary").value = r.summary || "";
-        document.getElementById("recIngredients").value = (r.ingredients || []).join("\n");
-        document.getElementById("recSteps").value = (r.steps || []).join("\n");
-        document.getElementById("recPhotoData").value = r.photo || "";
-        if (r.photo) document.getElementById("recPhotoStatus").textContent = "1:1 square photo attached";
+        document.getElementById("recId").value = r.id; document.getElementById("recTitle").value = r.title; document.getElementById("recPrep").value = r.prep; document.getElementById("recSeason").value = r.season;
+        document.getElementById("recSummary").value = r.summary || ""; document.getElementById("recIngredients").value = (r.ingredients || []).join("\n"); document.getElementById("recSteps").value = (r.steps || []).join("\n");
+        document.getElementById("recPhotoData").value = r.photo || ""; if (r.photo) document.getElementById("recPhotoStatus").textContent = "1:1 photo attached";
         populateRecipeDropdowns(r.beanId, r.syrupName);
-      } else {
-        document.getElementById("recipeFormTitle").textContent = "Add Drink Recipe";
-        populateRecipeDropdowns();
-      }
+      } else { document.getElementById("recipeFormTitle").textContent = "Add Drink Recipe"; populateRecipeDropdowns(); }
       openModal("recipeFormModal");
     }
 
     function saveRecipe(e) {
       e.preventDefault();
-      const existingId = document.getElementById("recId").value;
-      const item = {
-        id: existingId || "rec_" + Date.now(),
-        title: document.getElementById("recTitle").value.trim(),
-        prep: document.getElementById("recPrep").value,
-        season: document.getElementById("recSeason").value,
-        beanId: document.getElementById("recBean").value,
-        syrupName: document.getElementById("recSyrup").value,
-        summary: document.getElementById("recSummary").value.trim(),
-        photo: document.getElementById("recPhotoData").value,
-        ingredients: document.getElementById("recIngredients").value.split("\n").map(s => s.trim()).filter(Boolean),
-        steps: document.getElementById("recSteps").value.split("\n").map(s => s.trim()).filter(Boolean)
-      };
-
-      if (existingId) {
-        const idx = recipes.findIndex(r => r.id === existingId);
-        if (idx > -1) recipes[idx] = item;
-      } else {
-        recipes.unshift(item);
-      }
-
-      saveLocalState();
-      renderDrinks();
-      renderSyrups();
-      renderBeans();
-      closeModal("recipeFormModal");
-      pushToCloud({ sheet: "coffee_recipes", action: existingId ? "update" : "create", item });
-      showToast("Drink saved to Rohit’s Coffee Book");
+      const id = document.getElementById("recId").value;
+      const item = { id: id || "rec_" + Date.now(), title: document.getElementById("recTitle").value.trim(), prep: document.getElementById("recPrep").value, season: document.getElementById("recSeason").value, beanId: document.getElementById("recBean").value, syrupName: document.getElementById("recSyrup").value, summary: document.getElementById("recSummary").value.trim(), photo: document.getElementById("recPhotoData").value, ingredients: document.getElementById("recIngredients").value.split("\n").map(s=>s.trim()).filter(Boolean), steps: document.getElementById("recSteps").value.split("\n").map(s=>s.trim()).filter(Boolean) };
+      if (id) { const i = recipes.findIndex(r => r.id === id); if (i > -1) recipes[i] = item; } else recipes.unshift(item);
+      saveLocalState(); renderAll(); closeModal("recipeFormModal"); pushToCloud({ sheet: "coffee_recipes", action: id ? "update" : "create", item }); showToast("Drink saved");
     }
 
-    function deleteRecipe(id) {
-      if (!confirm("Delete this drink recipe?")) return;
-      recipes = recipes.filter(r => r.id !== id);
-      saveLocalState();
-      renderAll();
-      closeModal("detailModal");
-      pushToCloud({ sheet: "coffee_recipes", action: "delete", id });
-      showToast("Drink deleted");
-    }
+    function deleteRecipe(id) { if (!confirm("Delete this drink?")) return; recipes = recipes.filter(r => r.id !== id); saveLocalState(); renderAll(); closeModal("detailModal"); pushToCloud({ sheet: "coffee_recipes", action: "delete", id }); }
 
-    /* ==========================================================================
-       MODALS: SHARED SYRUPS (TWO-WAY SYNC)
-       ========================================================================== */
     function openSyrupModal(id = null) {
-      document.getElementById("syrupForm").reset();
-      document.getElementById("syrId").value = "";
-      document.getElementById("syrOrigin").value = APP_ORIGIN;
-
-      if (id) {
-        const s = syrups.find(item => item.id === id);
-        if (!s) return;
-        document.getElementById("syrupFormTitle").textContent = "Edit House Syrup";
-        document.getElementById("syrId").value = s.id;
-        document.getElementById("syrOrigin").value = s.origin || APP_ORIGIN;
-        document.getElementById("syrName").value = s.name;
-        document.getElementById("syrRatio").value = s.ratio || "";
-        document.getElementById("syrStorage").value = s.storage || "";
-        document.getElementById("syrRecipe").value = s.recipe || "";
-        document.getElementById("syrPairings").value = s.pairings || "";
-      } else {
-        document.getElementById("syrupFormTitle").textContent = "Add House Syrup";
-      }
+      document.getElementById("syrupForm").reset(); document.getElementById("syrId").value = ""; document.getElementById("syrOrigin").value = APP_ORIGIN;
+      if (id) { const s = syrups.find(x => x.id === id); if (!s) return; document.getElementById("syrupFormTitle").textContent = "Edit House Syrup"; document.getElementById("syrId").value = s.id; document.getElementById("syrOrigin").value = s.origin || APP_ORIGIN; document.getElementById("syrName").value = s.name; document.getElementById("syrRatio").value = s.ratio || ""; document.getElementById("syrStorage").value = s.storage || ""; document.getElementById("syrRecipe").value = s.recipe || ""; document.getElementById("syrPairings").value = s.pairings || ""; }
+      else document.getElementById("syrupFormTitle").textContent = "Add House Syrup";
       openModal("syrupFormModal");
     }
 
     function saveSyrup(e) {
       e.preventDefault();
-      const existingId = document.getElementById("syrId").value;
-      const item = {
-        id: existingId || "syr_" + Date.now(),
-        name: document.getElementById("syrName").value.trim(),
-        ratio: document.getElementById("syrRatio").value.trim(),
-        storage: document.getElementById("syrStorage").value.trim(),
-        recipe: document.getElementById("syrRecipe").value.trim(),
-        pairings: document.getElementById("syrPairings").value.trim(),
-        origin: document.getElementById("syrOrigin").value || APP_ORIGIN
-      };
-
-      if (existingId) {
-        const idx = syrups.findIndex(s => s.id === existingId);
-        if (idx > -1) syrups[idx] = item;
-      } else {
-        syrups = upsertByName([item], syrups, "name");
-      }
-
-      saveLocalState();
-      renderSyrups();
-      closeModal("syrupFormModal");
-      pushToCloud({ sheet: "syrups", action: existingId ? "update" : "create", item });
-      showToast("Syrup synced across Coffee & Matcha Books");
+      const id = document.getElementById("syrId").value;
+      const item = { id: id || "syr_" + Date.now(), name: document.getElementById("syrName").value.trim(), ratio: document.getElementById("syrRatio").value.trim(), storage: document.getElementById("syrStorage").value.trim(), recipe: document.getElementById("syrRecipe").value.trim(), pairings: document.getElementById("syrPairings").value.trim(), origin: document.getElementById("syrOrigin").value || APP_ORIGIN };
+      if (id) { const i = syrups.findIndex(s => s.id === id); if (i > -1) syrups[i] = item; } else syrups = upsertByName([item], syrups, "name");
+      saveLocalState(); renderSyrups(); closeModal("syrupFormModal"); pushToCloud({ sheet: "syrups", action: id ? "update" : "create", item }); showToast("Syrup synced");
     }
 
-    function deleteSyrup(id) {
-      const target = syrups.find(s => s.id === id);
-      if (!target) return;
-      if (!confirm(`Delete "${target.name}" from both Coffee Book and Matcha Book?`)) return;
-      syrups = syrups.filter(s => s.id !== id);
-      saveLocalState();
-      renderSyrups();
-      pushToCloud({ sheet: "syrups", action: "delete", id: target.id, name: target.name });
-      showToast("Syrup removed from shared apothecary");
-    }
+    function deleteSyrup(id) { const t = syrups.find(s => s.id === id); if (!t || !confirm(`Delete "${t.name}"?`)) return; syrups = syrups.filter(s => s.id !== id); saveLocalState(); renderSyrups(); pushToCloud({ sheet: "syrups", action: "delete", id: t.id, name: t.name }); }
 
-    /* ==========================================================================
-       MODALS: BEAN RANKINGS & NINJA DIAL-IN
-       ========================================================================== */
     function openBeanModal(id = null) {
-      document.getElementById("beanForm").reset();
-      document.getElementById("beanId").value = "";
-
-      if (id) {
-        const b = beans.find(item => item.id === id);
-        if (!b) return;
-        document.getElementById("beanFormTitle").textContent = "Edit Ranked Bean & Dial-In";
-        document.getElementById("beanId").value = b.id;
-        document.getElementById("beanRoaster").value = b.roaster;
-        document.getElementById("beanName").value = b.name;
-        document.getElementById("beanRoast").value = b.roast;
-        document.getElementById("beanOrigin").value = b.origin || "";
-        document.getElementById("beanScore").value = b.score;
-        document.getElementById("beanNotes").value = b.notes || "";
-        document.getElementById("beanGrind").value = b.grind || "";
-        document.getElementById("beanBasket").value = b.basket || "";
-        document.getElementById("beanTemp").value = b.temp || "";
-        document.getElementById("beanYield").value = b.yield || "";
-        document.getElementById("beanPrep").value = b.prep || "";
-      } else {
-        document.getElementById("beanFormTitle").textContent = "Add Ranked Bean";
-      }
+      document.getElementById("beanForm").reset(); document.getElementById("beanId").value = "";
+      if (id) { const b = beans.find(x => x.id === id); if (!b) return; document.getElementById("beanFormTitle").textContent = "Edit Ranked Bean & Dial-In"; document.getElementById("beanId").value = b.id; document.getElementById("beanRoaster").value = b.roaster; document.getElementById("beanName").value = b.name; document.getElementById("beanRoast").value = b.roast; document.getElementById("beanOrigin").value = b.origin || ""; document.getElementById("beanScore").value = b.score; document.getElementById("beanNotes").value = b.notes || ""; document.getElementById("beanGrind").value = b.grind || ""; document.getElementById("beanBasket").value = b.basket || ""; document.getElementById("beanTemp").value = b.temp || ""; document.getElementById("beanYield").value = b.yield || ""; document.getElementById("beanPrep").value = b.prep || ""; }
+      else document.getElementById("beanFormTitle").textContent = "Add Ranked Bean";
       openModal("beanFormModal");
     }
 
     function saveBean(e) {
       e.preventDefault();
-      const existingId = document.getElementById("beanId").value;
-      const item = {
-        id: existingId || "bean_" + Date.now(),
-        roaster: document.getElementById("beanRoaster").value.trim(),
-        name: document.getElementById("beanName").value.trim(),
-        roast: document.getElementById("beanRoast").value,
-        origin: document.getElementById("beanOrigin").value.trim(),
-        score: parseFloat(document.getElementById("beanScore").value) || 8.5,
-        notes: document.getElementById("beanNotes").value.trim(),
-        grind: document.getElementById("beanGrind").value.trim(),
-        basket: document.getElementById("beanBasket").value.trim(),
-        temp: document.getElementById("beanTemp").value.trim(),
-        yield: document.getElementById("beanYield").value.trim(),
-        prep: document.getElementById("beanPrep").value.trim()
-      };
-
-      if (existingId) {
-        const idx = beans.findIndex(b => b.id === existingId);
-        if (idx > -1) beans[idx] = item;
-      } else {
-        beans.push(item);
-      }
-
-      saveLocalState();
-      renderBeans();
-      renderDrinks();
-      closeModal("beanFormModal");
-      pushToCloud({ sheet: "coffee_beans", action: existingId ? "update" : "create", item });
-      showToast("Bean dial-in saved");
+      const id = document.getElementById("beanId").value;
+      const item = { id: id || "bean_" + Date.now(), roaster: document.getElementById("beanRoaster").value.trim(), name: document.getElementById("beanName").value.trim(), roast: document.getElementById("beanRoast").value, origin: document.getElementById("beanOrigin").value.trim(), score: parseFloat(document.getElementById("beanScore").value) || 8.5, notes: document.getElementById("beanNotes").value.trim(), grind: document.getElementById("beanGrind").value.trim(), basket: document.getElementById("beanBasket").value.trim(), temp: document.getElementById("beanTemp").value.trim(), yield: document.getElementById("beanYield").value.trim(), prep: document.getElementById("beanPrep").value.trim() };
+      if (id) { const i = beans.findIndex(b => b.id === id); if (i > -1) beans[i] = item; } else beans.push(item);
+      saveLocalState(); renderAll(); closeModal("beanFormModal"); pushToCloud({ sheet: "coffee_beans", action: id ? "update" : "create", item }); showToast("Bean saved");
     }
 
-    function deleteBean(id) {
-      if (!confirm("Remove this bean from your rankings?")) return;
-      beans = beans.filter(b => b.id !== id);
-      saveLocalState();
-      renderBeans();
-      renderDrinks();
-      pushToCloud({ sheet: "coffee_beans", action: "delete", id });
-      showToast("Bean removed");
-    }
+    function deleteBean(id) { if (!confirm("Remove this bean?")) return; beans = beans.filter(b => b.id !== id); saveLocalState(); renderAll(); pushToCloud({ sheet: "coffee_beans", action: "delete", id }); }
 
-    /* ==========================================================================
-       1:1 SQUARE PHOTO CROPPER
-       ========================================================================== */
     function handlePhotoFile(e) {
-      const file = e.target.files[0];
-      if (!file) return;
-      const reader = new FileReader();
-      reader.onload = ev => {
+      const f = e.target.files[0]; if (!f) return;
+      const r = new FileReader();
+      r.onload = ev => {
         cropImgObj = new Image();
         cropImgObj.onload = () => {
-          const stageSize = 300;
-          const minSide = Math.min(cropImgObj.width, cropImgObj.height);
-          cropState.baseScale = stageSize / minSide;
-          cropState.scale = 1;
-          cropState.x = (stageSize - cropImgObj.width * cropState.baseScale) / 2;
-          cropState.y = (stageSize - cropImgObj.height * cropState.baseScale) / 2;
-
-          const imgEl = document.getElementById("cropperImg");
-          imgEl.src = ev.target.result;
+          const minS = Math.min(cropImgObj.width, cropImgObj.height);
+          cropState.baseScale = 300 / minS; cropState.scale = 1;
+          cropState.x = (300 - cropImgObj.width * cropState.baseScale) / 2;
+          cropState.y = (300 - cropImgObj.height * cropState.baseScale) / 2;
+          document.getElementById("cropperImg").src = ev.target.result;
           document.getElementById("cropperZoom").value = 1;
-          updateCropTransform();
-          openModal("cropperModal");
+          updateCropTransform(); openModal("cropperModal");
         };
         cropImgObj.src = ev.target.result;
       };
-      reader.readAsDataURL(file);
+      r.readAsDataURL(f);
     }
 
     function updateCropTransform() {
       cropState.scale = parseFloat(document.getElementById("cropperZoom").value) || 1;
-      const totalScale = cropState.baseScale * cropState.scale;
-      const imgEl = document.getElementById("cropperImg");
-      imgEl.style.width = cropImgObj.width * totalScale + "px";
-      imgEl.style.height = cropImgObj.height * totalScale + "px";
-      imgEl.style.transform = `translate(${cropState.x}px, ${cropState.y}px)`;
+      const s = cropState.baseScale * cropState.scale;
+      const img = document.getElementById("cropperImg");
+      img.style.width = cropImgObj.width * s + "px"; img.style.height = cropImgObj.height * s + "px";
+      img.style.transform = `translate(${cropState.x}px,${cropState.y}px)`;
     }
 
-    (function initCropDrag() {
-      const stage = document.getElementById("cropperStage");
-      stage.addEventListener("pointerdown", e => {
-        cropState.dragging = true;
-        cropState.startX = e.clientX - cropState.x;
-        cropState.startY = e.clientY - cropState.y;
-        stage.setPointerCapture(e.pointerId);
-      });
-      stage.addEventListener("pointermove", e => {
-        if (!cropState.dragging) return;
-        cropState.x = e.clientX - cropState.startX;
-        cropState.y = e.clientY - cropState.startY;
-        updateCropTransform();
-      });
-      stage.addEventListener("pointerup", () => { cropState.dragging = false; });
+    (function () {
+      const st = document.getElementById("cropperStage");
+      st.addEventListener("pointerdown", e => { cropState.dragging = true; cropState.startX = e.clientX - cropState.x; cropState.startY = e.clientY - cropState.y; st.setPointerCapture(e.pointerId); });
+      st.addEventListener("pointermove", e => { if (!cropState.dragging) return; cropState.x = e.clientX - cropState.startX; cropState.y = e.clientY - cropState.startY; updateCropTransform(); });
+      st.addEventListener("pointerup", () => { cropState.dragging = false; });
     })();
 
     function applyCrop() {
-      const outSize = 720;
-      const ratio = outSize / 300;
-      const totalScale = cropState.baseScale * cropState.scale * ratio;
-      const canvas = document.createElement("canvas");
-      canvas.width = outSize;
-      canvas.height = outSize;
-      const ctx = canvas.getContext("2d");
-      ctx.drawImage(
-        cropImgObj,
-        cropState.x * ratio,
-        cropState.y * ratio,
-        cropImgObj.width * totalScale,
-        cropImgObj.height * totalScale
-      );
-      const dataUrl = canvas.toDataURL("image/jpeg", 0.86);
-      document.getElementById("recPhotoData").value = dataUrl;
-      document.getElementById("recPhotoStatus").textContent = "1:1 square photo cropped & ready";
-      closeModal("cropperModal");
+      const c = document.createElement("canvas"); c.width = 720; c.height = 720;
+      const ctx = c.getContext("2d"); const ratio = 720 / 300;
+      ctx.drawImage(cropImgObj, cropState.x * ratio, cropState.y * ratio, cropImgObj.width * cropState.baseScale * cropState.scale * ratio, cropImgObj.height * cropState.baseScale * cropState.scale * ratio);
+      document.getElementById("recPhotoData").value = c.toDataURL("image/jpeg", 0.86);
+      document.getElementById("recPhotoStatus").textContent = "1:1 photo cropped"; closeModal("cropperModal");
     }
 
-    /* ==========================================================================
-       4x6 PRINT & 9x16 STORY PNG RECIPE CARD EXPORTER
-       ========================================================================== */
-    function wrapCanvasText(ctx, text, x, y, maxWidth, lineHeight, maxLines = 10) {
-      const words = String(text || "").split(/\s+/);
-      let line = "";
-      let linesDrawn = 0;
+    function wrapCanvasText(ctx, text, x, y, maxW, lh, maxL = 10) {
+      const words = String(text || "").split(/\s+/); let line = "", n = 0;
       for (let i = 0; i < words.length; i++) {
         const test = line + words[i] + " ";
-        if (ctx.measureText(test).width > maxWidth && i > 0) {
-          ctx.fillText(line.trim(), x, y);
-          line = words[i] + " ";
-          y += lineHeight;
-          linesDrawn++;
-          if (linesDrawn >= maxLines) return y;
-        } else {
-          line = test;
-        }
+        if (ctx.measureText(test).width > maxW && i > 0) { ctx.fillText(line.trim(), x, y); line = words[i] + " "; y += lh; if (++n >= maxL) return y; } else line = test;
       }
-      if (line.trim() && linesDrawn < maxLines) {
-        ctx.fillText(line.trim(), x, y);
-        y += lineHeight;
-      }
+      if (line.trim() && n < maxL) { ctx.fillText(line.trim(), x, y); y += lh; }
       return y;
     }
 
     async function exportRecipeCard(format) {
-      const r = recipes.find(item => item.id === activeDetailId);
-      if (!r) return;
+      const r = recipes.find(x => x.id === activeDetailId); if (!r) return;
       const bean = getBeanById(r.beanId);
-
-      const isStory = format === "9x16";
-      const W = isStory ? 1080 : 1200;
-      const H = isStory ? 1920 : 1800;
-
-      const canvas = document.createElement("canvas");
-      canvas.width = W;
-      canvas.height = H;
-      const ctx = canvas.getContext("2d");
-
-      // Warm paper ground & brass double border
-      ctx.fillStyle = "#FBF8F3";
-      ctx.fillRect(0, 0, W, H);
-
-      ctx.strokeStyle = "#B08A57";
-      ctx.lineWidth = 3;
-      ctx.strokeRect(42, 42, W - 84, H - 84);
-      ctx.lineWidth = 1;
-      ctx.strokeRect(56, 56, W - 112, H - 112);
-
-      // Cover-matched header above photo
-      ctx.fillStyle = "#8E6C3E";
-      ctx.font = "600 22px Inter, sans-serif";
-      ctx.textAlign = "center";
-      ctx.fillText("ROHIT’S COFFEE BOOK", W / 2, 118);
-
-      let cursorY = 152;
-
-      // Optional 1:1 photo
+      const isStory = format === "9x16", W = isStory ? 1080 : 1200, H = isStory ? 1920 : 1800;
+      const c = document.createElement("canvas"); c.width = W; c.height = H; const ctx = c.getContext("2d");
+      ctx.fillStyle = "#F7F2EA"; ctx.fillRect(0, 0, W, H);
+      ctx.strokeStyle = "#9C6B3F"; ctx.lineWidth = 3; ctx.strokeRect(42, 42, W - 84, H - 84);
+      ctx.fillStyle = "#6F4928"; ctx.font = "600 22px Inter, sans-serif"; ctx.textAlign = "center";
+      ctx.fillText("ROHIT’S COFFEE BOOK", W / 2, 116);
+      let y = 152;
       if (r.photo) {
-        const img = await new Promise(resolve => {
-          const im = new Image();
-          im.onload = () => resolve(im);
-          im.onerror = () => resolve(null);
-          im.src = r.photo;
-        });
-        if (img) {
-          const photoSize = isStory ? 540 : 460;
-          const px = (W - photoSize) / 2;
-          ctx.drawImage(img, px, cursorY, photoSize, photoSize);
-          ctx.strokeStyle = "#D4C8B6";
-          ctx.lineWidth = 2;
-          ctx.strokeRect(px, cursorY, photoSize, photoSize);
-          cursorY += photoSize + 56;
-        }
-      } else {
-        cursorY += 28;
+        const im = await new Promise(res => { const i = new Image(); i.onload = () => res(i); i.onerror = () => res(null); i.src = r.photo; });
+        if (im) { const sz = isStory ? 540 : 460, px = (W - sz) / 2; ctx.drawImage(im, px, y, sz, sz); y += sz + 56; }
       }
-
-      // Title
-      ctx.fillStyle = "#2C241E";
-      ctx.font = "600 58px 'Cormorant Garamond', Georgia, serif";
-      cursorY = wrapCanvasText(ctx, r.title, W / 2, cursorY, W - 180, 64, 2);
-
-      // Bean subheading in italics (no ranking score)
-      if (bean) {
-        ctx.fillStyle = "#8E6C3E";
-        ctx.font = "italic 34px 'Cormorant Garamond', Georgia, serif";
-        cursorY = wrapCanvasText(ctx, `${bean.roaster} — ${bean.name}`, W / 2, cursorY + 4, W - 200, 40, 1);
-      }
-
-      cursorY += 28;
-      ctx.textAlign = "left";
-      const leftX = 110;
-      const contentW = W - 220;
-
-      // Ingredients
-      ctx.fillStyle = "#8E6C3E";
-      ctx.font = "700 21px Inter, sans-serif";
-      ctx.fillText("INGREDIENTS", leftX, cursorY);
-      cursorY += 36;
-
-      ctx.fillStyle = "#2C241E";
-      ctx.font = "400 27px Inter, sans-serif";
-      for (const ing of (r.ingredients || [])) {
-        cursorY = wrapCanvasText(ctx, "• " + ing, leftX, cursorY, contentW, 36, 2);
-      }
-
-      cursorY += 26;
-
-      // Method
-      ctx.fillStyle = "#8E6C3E";
-      ctx.font = "700 21px Inter, sans-serif";
-      ctx.fillText("METHOD", leftX, cursorY);
-      cursorY += 36;
-
-      ctx.fillStyle = "#2C241E";
-      ctx.font = "400 26px Inter, sans-serif";
-      (r.steps || []).forEach((step, idx) => {
-        if (cursorY < H - 120) {
-          cursorY = wrapCanvasText(ctx, `${idx + 1}. ${step}`, leftX, cursorY, contentW, 35, 3) + 6;
-        }
-      });
-
-      const link = document.createElement("a");
-      link.download = `${r.title.toLowerCase().replace(/[^a-z0-9]+/g, "-")}-${format}.png`;
-      link.href = canvas.toDataURL("image/png");
-      link.click();
+      ctx.fillStyle = "#2B1D14"; ctx.font = "600 58px 'Cormorant Garamond', Georgia, serif";
+      y = wrapCanvasText(ctx, r.title, W / 2, y, W - 180, 64, 2);
+      if (bean) { ctx.fillStyle = "#6F4928"; ctx.font = "italic 34px 'Cormorant Garamond', Georgia, serif"; y = wrapCanvasText(ctx, `${bean.roaster} — ${bean.name}`, W / 2, y + 4, W - 200, 40, 1); }
+      ctx.textAlign = "left"; const lx = 110, cw = W - 220; y += 26;
+      ctx.fillStyle = "#6F4928"; ctx.font = "700 21px Inter, sans-serif"; ctx.fillText("INGREDIENTS", lx, y); y += 36;
+      ctx.fillStyle = "#2B1D14"; ctx.font = "400 27px Inter, sans-serif";
+      for (const ing of (r.ingredients || [])) y = wrapCanvasText(ctx, "• " + ing, lx, y, cw, 36, 2);
+      y += 26; ctx.fillStyle = "#6F4928"; ctx.font = "700 21px Inter, sans-serif"; ctx.fillText("METHOD", lx, y); y += 36;
+      ctx.fillStyle = "#2B1D14"; ctx.font = "400 26px Inter, sans-serif";
+      (r.steps || []).forEach((s, i) => { if (y < H - 120) y = wrapCanvasText(ctx, `${i + 1}. ${s}`, lx, y, cw, 35, 3) + 6; });
+      const a = document.createElement("a"); a.download = `${r.title.toLowerCase().replace(/[^a-z0-9]+/g, "-")}-${format}.png`; a.href = c.toDataURL("image/png"); a.click();
       showToast(`Exported ${format} PNG card`);
     }
 
-    /* ==========================================================================
-       UTILITIES
-       ========================================================================== */
     function openModal(id) { document.getElementById(id).classList.add("open"); }
     function closeModal(id) { document.getElementById(id).classList.remove("open"); }
-
-    function escapeHtml(str) {
-      return String(str || "")
-        .replace(/&/g, "&amp;")
-        .replace(/</g, "&lt;")
-        .replace(/>/g, "&gt;")
-        .replace(/"/g, "&quot;");
-    }
-
-    function showToast(msg) {
-      const t = document.getElementById("toast");
-      t.textContent = msg;
-      t.classList.add("show");
-      clearTimeout(window._toastTimer);
-      window._toastTimer = setTimeout(() => t.classList.remove("show"), 2600);
-    }
-
+    function showToast(m) { const t = document.getElementById("toast"); t.textContent = m; t.classList.add("show"); clearTimeout(window._tt); window._tt = setTimeout(() => t.classList.remove("show"), 2500); }
     document.getElementById("syncStatusBtn").addEventListener("click", syncFromCloud);
 
-    // Boot
-    loadLocalState();
-    renderAll();
-    syncFromCloud();
+    loadLocalState(); renderAll(); syncFromCloud();
   </script>
 </body>
 </html>
